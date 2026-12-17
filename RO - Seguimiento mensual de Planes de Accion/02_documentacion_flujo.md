@@ -126,8 +126,8 @@ Historial reciente: 11-dic ejecuciones fallidas y canceladas; 12 al 15-dic cance
 
 ## 7. Observaciones y posibles mejoras (para decidir antes de modificar)
 
-1. **Condición de primer día hábil invertida** (`= false`): corre a diario y no el primer día hábil. Revertir a `true` al pasar a producción.
-2. **Destinatarios en modo prueba:** TO fijo a lpalacios@ y jlicla@; falta poner TO = responsable y CC = dueños.
+1. **Condición de primer día hábil invertida** (`= false`): corre a diario y no el primer día hábil. Revertir a `true` al pasar a producción (ver `03_paso_a_produccion.md`).
+2. **Destinatarios en modo prueba:** TO fijo a lpalacios@ y jlicla@; falta poner TO = responsable y CC = dueños. → Ver checklist y pasos exactos en `03_paso_a_produccion.md`.
 3. **126 subcarpetas para 120 planes:** la agrupación usa `union` (distingue mayúsculas/espacios) pero el filtro por grupo no; si una unidad viene escrita de dos formas, sus planes se procesan dos veces y el Excel se sobrescribe. Conviene revisar.
 4. **Enlaces por unidad:** se buscan solo por nombre de Unidad; si dos áreas tienen una unidad con el mismo nombre se toma el primer enlace.
 5. **Plazo en formato técnico:** `var_fecha_plazo` es `yyyy-MM-ddT00:00:00Z` y así se muestra en el correo; mejor `dd/MM/yyyy`.
