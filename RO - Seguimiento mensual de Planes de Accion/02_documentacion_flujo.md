@@ -61,6 +61,8 @@ Variables que calcula al inicio:
 Calcula el primer día hábil (si el 1 cae sábado → lunes 3; domingo → lunes 2).
 **Ojo:** la condición está escrita como `igual(hoy, primer día hábil) = false`, o sea **todo el proceso corre cuando hoy NO es el primer día hábil**. Parece una inversión dejada para pruebas: hoy el flujo procesa y envía correos **todos los días** excepto el primer día hábil.
 
+> **Decisión 2026-12-18:** al pasar a producción, el día objetivo cambia de "primer día hábil" a **"último día hábil del mes"** (no solo se corrige `false`→`true`, también se reescribe la fórmula de la fecha). El mes de referencia que procesa el flujo (`var_fin_mes` = fin del mes anterior) **no cambia**. Ver expresión nueva y pasos en `03_paso_a_produccion.md`.
+
 ### 4.3 Lectura y cruce de datos
 1. `get_tbl_planes`, `get_tbl_riesgos`, `get_tbl_directorio`: leen las 3 tablas.
 2. `fil_planes_activos`: deja planes con estado no vacío, distinto de **Implementado** y **Desestimado**, y con Fecha aprobada de implementación.
@@ -126,7 +128,7 @@ Historial reciente: 11-dic ejecuciones fallidas y canceladas; 12 al 15-dic cance
 
 ## 7. Observaciones y posibles mejoras (para decidir antes de modificar)
 
-1. **Condición de primer día hábil invertida** (`= false`): corre a diario y no el primer día hábil. Revertir a `true` al pasar a producción (ver `03_paso_a_produccion.md`).
+1. **Condición de primer día hábil invertida** (`= false`): corre a diario y no el primer día hábil. Al pasar a producción se cambia el día objetivo a **último día hábil del mes** y se corrige a `= true` (ver `03_paso_a_produccion.md`).
 2. **Destinatarios en modo prueba:** TO fijo a lpalacios@ y jlicla@; falta poner TO = responsable y CC = dueños. → Ver checklist y pasos exactos en `03_paso_a_produccion.md`.
 3. **126 subcarpetas para 120 planes:** la agrupación usa `union` (distingue mayúsculas/espacios) pero el filtro por grupo no; si una unidad viene escrita de dos formas, sus planes se procesan dos veces y el Excel se sobrescribe. Conviene revisar.
 4. **Enlaces por unidad:** se buscan solo por nombre de Unidad; si dos áreas tienen una unidad con el mismo nombre se toma el primer enlace.
