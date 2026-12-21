@@ -13,10 +13,19 @@ El objetivo es tener, para cada flujo, una carpeta con:
 
 ## Índice de flujos
 
+> Para entender cómo se relacionan los 8 flujos y qué corregir primero: [`MAPA_FLUJOS_RO.md`](./MAPA_FLUJOS_RO.md).
+> El detalle de cada acción y qué se puede modificar está en `04_acciones_una_por_una.md`, dentro de cada carpeta.
+
 | # | Flujo | Carpeta | Frecuencia | Estado de la revisión | Última revisión |
 |---|---|---|---|---|---|
-| 1 | RO - Seguimiento mensual de Planes de Acción | [`RO - Seguimiento mensual de Planes de Accion/`](./RO%20-%20Seguimiento%20mensual%20de%20Planes%20de%20Accion/) | Diaria 08:00 (actúa el 1.er día hábil del mes) | ✅ Corregido – ejecución exitosa 16-dic-2026 · 🧪 en modo prueba (ver `03_paso_a_produccion.md`) | 2026-12-17 |
-| 2 | _(pendiente)_ | | | ⏳ Por revisar | |
+| 1 | RO - Seguimiento mensual de Planes de Acción | [`RO - Seguimiento mensual de Planes de Accion/`](./RO%20-%20Seguimiento%20mensual%20de%20Planes%20de%20Accion/) | Diaria 08:00 (actúa el último día hábil del mes) | ✅ Corregido – ejecución exitosa 18-dic-2026 · cambios de producción aplicados ese día, sin ejecutar aún · **apagado** | 2026-12-21 |
+| 2 | RO - Recordatorios de sustentos de Planes de Acción | [`RO - Recordatorios de sustentos de Planes de Accion/`](./RO%20-%20Recordatorios%20de%20sustentos%20de%20Planes%20de%20Accion/) | Diaria 08:00 | ⚠️ Con errores · apagado | 2026-12-21 |
+| 3 | RO - Bitácora automática de sustentos de Planes de Acción | [`RO - Bitacora automatica de sustentos de Planes de Accion/`](./RO%20-%20Bitacora%20automatica%20de%20sustentos%20de%20Planes%20de%20Accion/) | Al subir archivo | ⚠️ Con errores · apagado | 2026-12-21 |
+| 4 | RO - Resumen cierre de sustentos de Planes de Acción | [`RO - Resumen cierre de sustentos de Planes de Accion/`](./RO%20-%20Resumen%20cierre%20de%20sustentos%20de%20Planes%20de%20Accion/) | Diaria 17:00 | ⚠️ Con errores · apagado | 2026-12-21 |
+| 5 | RO - Seguimiento mensual de KRIs | [`RO - Seguimiento mensual de KRIs/`](./RO%20-%20Seguimiento%20mensual%20de%20KRIs/) | Diaria 08:00 | ⚠️ Con errores · apagado | 2026-12-21 |
+| 6 | RO - Recordatorios de sustentos de KRIs | [`RO - Recordatorios de sustentos de KRIs/`](./RO%20-%20Recordatorios%20de%20sustentos%20de%20KRIs/) | Diaria 08:00 | ⚠️ Con errores · apagado | 2026-12-21 |
+| 7 | RO - Bitácora automática de sustentos de KRIs | [`RO - Bitacora automatica de sustentos de KRIs/`](./RO%20-%20Bitacora%20automatica%20de%20sustentos%20de%20KRIs/) | Al subir archivo | ⚠️ Con errores · apagado | 2026-12-21 |
+| 8 | RO - Resumen cierre de sustentos de KRIs | [`RO - Resumen cierre de sustentos de KRIs/`](./RO%20-%20Resumen%20cierre%20de%20sustentos%20de%20KRIs/) | Diaria 08:00 | ⚠️ Con errores · apagado | 2026-12-21 |
 
 Leyenda de estado: ⏳ Por revisar · 🔍 En revisión · ⚠️ Con errores · ✅ Corregido / OK
 
@@ -27,7 +36,7 @@ Leyenda de estado: ⏳ Por revisar · 🔍 En revisión · ⚠️ Con errores ·
 ```
 POWER_AUTOMATE/
 ├── README.md                              ← este archivo (índice general)
-├── .gitignore                             ← excluye *.xlsx (datos sensibles)
+├── .gitignore                             ← excluye *.xlsx y *.zip (datos y flujos exportados)
 └── <Nombre del flujo>/                    ← una carpeta por flujo
     ├── 00_detalles_flujo.md               ← ficha: ID, entorno, disparador, conexiones, historial de ejecuciones
     ├── 01_diagnostico_ejecucion_AAAA-MM-DD.md  ← un archivo por cada revisión/diagnóstico
