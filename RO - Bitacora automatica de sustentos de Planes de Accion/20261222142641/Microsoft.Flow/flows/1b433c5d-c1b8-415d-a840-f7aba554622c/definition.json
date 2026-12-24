@@ -1,0 +1,362 @@
+{
+  "name": "b13526da-e0e5-4e8e-99b8-bb696907955d",
+  "id": "/providers/Microsoft.Flow/flows/b13526da-e0e5-4e8e-99b8-bb696907955d",
+  "type": "Microsoft.Flow/flows",
+  "properties": {
+    "apiId": "/providers/Microsoft.PowerApps/apis/shared_logicflows",
+    "displayName": "RO - Bitácora automática de sustentos de Planes de Acción",
+    "definition": {
+      "metadata": {
+        "workflowEntityId": null,
+        "processAdvisorMetadata": null,
+        "flowChargedByPaygo": null,
+        "flowclientsuspensionreason": "None",
+        "flowclientsuspensiontime": null,
+        "flowclientsuspensionreasondetails": null,
+        "creator": {
+          "id": "bfce6bd7-9634-4915-8828-e95af8e24cd1",
+          "type": "User",
+          "tenantId": "9a2bc5f0-580b-4178-aa35-836e9eb5b4e8"
+        },
+        "provisioningMethod": "FromDefinition",
+        "failureAlertSubscription": true,
+        "clientLastModifiedTime": "2026-06-12T21:25:59.8013945Z",
+        "connectionKeySavedTimeKey": "2026-12-04T09:23:02.4430257Z",
+        "creationSource": "Portal",
+        "modifiedSources": "Portal",
+        "clientCreatedTime": "2026-04-28T20:21:36Z",
+        "migrationSourceId": "/subscriptions/2c07b9bc-13e6-4197-bc68-e55e953e2c75/resourceGroups/9a2bc5f0580b4178aa35836e9eb5b4e8-default9a2bc5f0580b4178aa35836e9eb5b4e8-env/providers/Microsoft.Logic/workflows/b13526da-e0e5-4e8e-99b8-bb696907955d-azshadow"
+      },
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$authentication": { "defaultValue": {}, "type": "SecureObject" },
+        "$connections": { "defaultValue": {}, "type": "Object" }
+      },
+      "triggers": {
+        "When_a_file_is_created_(properties_only)": {
+          "recurrence": { "frequency": "Minute", "interval": 5 },
+          "evaluatedRecurrence": { "frequency": "Minute", "interval": 5 },
+          "splitOn": "@triggerOutputs()?['body/value']",
+          "metadata": {
+            "operationMetadataId": "26fcd1d2-8910-4a55-8c7f-e1c0d3f6729f"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "dataset": "https://mafperu.sharepoint.com/sites/RiesgosNoFinancieros",
+              "table": "acc262ed-8417-4577-b937-2d647c6a4a4b"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+              "connectionName": "shared_sharepointonline-1",
+              "operationId": "GetOnNewFileItems"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        }
+      },
+      "actions": {
+        "cond_es_sustento_pa": {
+          "actions": {
+            "cmp_ruta_archivo": {
+              "metadata": {
+                "operationMetadataId": "b70f0c1a-2fd3-4f0c-babb-74323e2010e6"
+              },
+              "type": "Compose",
+              "inputs": "@triggerOutputs()?['body/{Path}']"
+            },
+            "cmp_nombre_archivo": {
+              "runAfter": { "cmp_ruta_archivo": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "4e1b1eb0-f688-46a9-a8e4-00608724a5c5"
+              },
+              "type": "Compose",
+              "inputs": "@triggerOutputs()?['body/{FilenameWithExtension}']"
+            },
+            "cmp_usuario_carga": {
+              "runAfter": { "cmp_nombre_archivo": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "20ba7f91-432b-42be-99b4-b27f197de4ac"
+              },
+              "type": "Compose",
+              "inputs": "@coalesce(\r\n  triggerOutputs()?['body/Author/DisplayName'],\r\n  triggerOutputs()?['body/Editor/DisplayName'],\r\n  'Usuario no identificado'\r\n)"
+            },
+            "cmp_correo_usuario_carga": {
+              "runAfter": { "cmp_usuario_carga": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "b7ec18ba-1009-4748-93d0-06bab2b6d4e4"
+              },
+              "type": "Compose",
+              "inputs": "@coalesce(\r\n  triggerOutputs()?['body/Author/Email'],\r\n  triggerOutputs()?['body/Editor/Email'],\r\n  ''\r\n)"
+            },
+            "cmp_fecha_hora_carga": {
+              "runAfter": { "cmp_correo_usuario_carga": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "37f036f0-b92d-4ad1-96de-01189d66c226"
+              },
+              "type": "Compose",
+              "inputs": "@formatDateTime(\r\n  convertTimeZone(utcNow(),'UTC','SA Pacific Standard Time'),\r\n  'dd/MM/yyyy HH:mm',\r\n  'es-ES'\r\n)"
+            },
+            "cmp_partes_ruta": {
+              "runAfter": { "cmp_fecha_hora_carga": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "3b6fad7f-fa4f-42c9-b719-462f25c32297"
+              },
+              "type": "Compose",
+              "inputs": "@split(outputs('cmp_ruta_archivo'), '/')"
+            },
+            "cmp_codigo_pa": {
+              "runAfter": { "cmp_partes_ruta": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "60c3a617-8d7c-4afd-9891-3676f2edd5ef"
+              },
+              "type": "Compose",
+              "inputs": "@first(\r\n  split(\r\n    last(\r\n      split(outputs('cmp_ruta_archivo'), 'Sustentos PA/')\r\n    ),\r\n    '/'\r\n  )\r\n)"
+            },
+            "cmp_unidad": {
+              "runAfter": { "cmp_codigo_pa_normalizado": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "07b42079-6964-4eb6-a4d1-dd213d107cfe"
+              },
+              "type": "Compose",
+              "inputs": "@last(\r\n  split(\r\n    first(\r\n      split(outputs('cmp_ruta_archivo'), '/Sustentos PA/')\r\n    ),\r\n    '/'\r\n  )\r\n)"
+            },
+            "cmp_area": {
+              "runAfter": { "cmp_unidad": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "b3b3a8ba-56e6-42b9-a612-5e90ea29ffb1"
+              },
+              "type": "Compose",
+              "inputs": "@last(\r\n  take(\r\n    split(\r\n      first(\r\n        split(outputs('cmp_ruta_archivo'), '/Sustentos PA/')\r\n      ),\r\n      '/'\r\n    ),\r\n    sub(\r\n      length(\r\n        split(\r\n          first(\r\n            split(outputs('cmp_ruta_archivo'), '/Sustentos PA/')\r\n          ),\r\n          '/'\r\n        )\r\n      ),\r\n      1\r\n    )\r\n  )\r\n)"
+            },
+            "cmp_macroproceso": {
+              "runAfter": { "cmp_area": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "ed4f708f-e31f-4cb7-8b07-469090099b7a"
+              },
+              "type": "Compose",
+              "inputs": "@last(\r\n  take(\r\n    split(\r\n      first(\r\n        split(outputs('cmp_ruta_archivo'), '/Sustentos PA/')\r\n      ),\r\n      '/'\r\n    ),\r\n    sub(\r\n      length(\r\n        split(\r\n          first(\r\n            split(outputs('cmp_ruta_archivo'), '/Sustentos PA/')\r\n          ),\r\n          '/'\r\n        )\r\n      ),\r\n      2\r\n    )\r\n  )\r\n)"
+            },
+            "crear_link_archivo_sustento": {
+              "runAfter": { "cmp_descripcion_pa": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "6b0ea6a9-dd14-4f6e-b644-44e2efea546d"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "dataset": "https://mafperu.sharepoint.com/sites/RiesgosNoFinancieros",
+                  "table": "acc262ed-8417-4577-b937-2d647c6a4a4b",
+                  "id": "@triggerBody()?['ID']",
+                  "permission/type": "edit",
+                  "permission/scope": "organization"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+                  "connectionName": "shared_sharepointonline-2",
+                  "operationId": "CreateSharingLink"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "add_row_bitacora_sustentos": {
+              "runAfter": { "crear_link_archivo_sustento": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "90f8c1d4-b662-4c23-8036-7565c68e9b9a",
+                "tableId": "{F77AFA8F-10A6-4E8C-855B-A646DE7D5366}"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "source": "https://mafperu.sharepoint.com/sites/RiesgosNoFinancieros",
+                  "drive": "b!3Ssq_wqURkC-_zwOkqGeALdQ2nyC1QFGrwLf5yhnEuftYsKsF4R3Rbk3LWR8akpL",
+                  "file": "/Riesgo Operacional/Mapa de riesgos/Plantillas/Bitacora_Sustentos_PA.xlsx",
+                  "table": "{F77AFA8F-10A6-4E8C-855B-A646DE7D5366}",
+                  "item/Fecha carga": "@outputs('cmp_fecha_hora_carga')\r\n",
+                  "item/Usuario": "@outputs('cmp_usuario_carga')\r\n",
+                  "item/Correo usuario": "@outputs('cmp_correo_usuario_carga')\r\n",
+                  "item/Macroproceso": "@outputs('cmp_macroproceso')\r\n",
+                  "item/Área": "@outputs('cmp_area')\r\n",
+                  "item/Unidad": "@outputs('cmp_unidad')\r\n",
+                  "item/Código P_x002e_A_x002e_": "@outputs('cmp_codigo_pa')\r\n",
+                  "item/Descripción P_x002e_A_x002e_": "@outputs('cmp_descripcion_pa')",
+                  "item/Nombre archivo": "@outputs('cmp_nombre_archivo')\r\n",
+                  "item/Ruta archivo": "@outputs('cmp_ruta_archivo')\r\n",
+                  "item/Link archivo": "@body('crear_link_archivo_sustento')?['link']?['webUrl']\r\n",
+                  "item/Estado registro": "Registrado"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_excelonlinebusiness",
+                  "connectionName": "shared_excelonlinebusiness-2",
+                  "operationId": "AddRowV2"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "get_metadata_bitacora_sustentos": {
+              "runAfter": { "add_row_bitacora_sustentos": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "8bc98322-c861-47db-8759-0b83310e8c33"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "dataset": "https://mafperu.sharepoint.com/sites/RiesgosNoFinancieros",
+                  "path": "/Documentos Compartidos/Riesgo Operacional/Mapa de riesgos/Plantillas/Bitacora_Sustentos_PA.xlsx"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+                  "connectionName": "shared_sharepointonline-1",
+                  "operationId": "GetFileMetadataByPath"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "crear_link_bitacora_sustentos": {
+              "runAfter": { "get_metadata_bitacora_sustentos": ["Succeeded"] },
+              "metadata": {
+                "operationMetadataId": "20c0c8df-5239-4fd1-ada5-2ea0931e2b6f"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "dataset": "https://mafperu.sharepoint.com/sites/RiesgosNoFinancieros",
+                  "table": "acc262ed-8417-4577-b937-2d647c6a4a4b",
+                  "id": "@outputs('get_metadata_bitacora_sustentos')?['body/ItemId']",
+                  "permission/type": "edit",
+                  "permission/scope": "organization"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+                  "connectionName": "shared_sharepointonline-1",
+                  "operationId": "CreateSharingLink"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "send_email_aviso_sustento_cargado": {
+              "runAfter": { "crear_link_bitacora_sustentos": ["Succeeded"] },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "emailMessage/To": "dsuclle@mafperu.com",
+                  "emailMessage/Subject": "@concat(\r\n  'Nuevo sustento cargado – ',\r\n  outputs('cmp_codigo_pa')\r\n)",
+                  "emailMessage/Body": "<div style=\"margin:0; padding:0; background:#f4f4f4; font-family:'Arial Narrow', Arial, sans-serif; color:#222222;\">\n  <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"width:100%; background:#f4f4f4; border-collapse:collapse;\">\n    <tbody>\n      <tr>\n        <td style=\"padding:22px 10px;\">\n          <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"width:100%; max-width:760px; background:#ffffff; border-collapse:collapse; border:1px solid #D9D9D6;\">\n\n            <tbody>\n              <!-- HEADER -->\n              <tr>\n                <td style=\"background:#C8102E; color:#ffffff; padding:24px 30px;\">\n                  <div style=\"font-size:25px; line-height:31px; font-weight:bold;\">\n                    Nuevo sustento cargado\n                  </div>\n                  <div style=\"font-size:15px; line-height:20px; margin-top:6px;\">\n                    Registro automático de evidencia\n                  </div>\n                </td>\n              </tr>\n\n              <!-- MENSAJE -->\n              <tr>\n                <td style=\"padding:26px 30px 18px 30px;\">\n                  <p style=\"margin:0 0 14px 0; font-size:15px; line-height:23px;\">\n                    Se ha registrado la carga de un nuevo sustento para un <b>Plan de Acción</b>.\n                  </p>\n\n                  <p style=\"margin:0; font-size:14px; line-height:22px; color:#555555;\">\n                    El detalle fue registrado automáticamente en la bitácora de sustentos.\n                  </p>\n                </td>\n              </tr>\n\n              <!-- DETALLE DE CARGA -->\n              <tr>\n                <td style=\"padding:0 30px 24px 30px;\">\n\n                  <!-- CABECERA DETALLE DE CARGA -->\n                  <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"width:100%; border-collapse:collapse; border:1px solid #D9D9D6; border-bottom:0;\">\n                    <tbody>\n                      <tr>\n                        <td style=\"background:#C8102E; color:#ffffff; padding:12px 14px; font-size:16px; line-height:21px; font-weight:bold;\">\n                          Detalle de carga\n                        </td>\n                      </tr>\n                    </tbody>\n                  </table>\n\n                  <!-- TABLA DETALLE -->\n                  <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"width:100%; border-collapse:collapse; border:1px solid #D9D9D6;\">\n                    <tbody>\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Usuario\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_usuario_carga')}\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Correo usuario\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_correo_usuario_carga')}\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Fecha y hora\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_fecha_hora_carga')}\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Código P.A.\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_codigo_pa')}\n                        </td>\n                      </tr>\n<tr>\n  <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n    Descripción P.A.\n  </td>\n  <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n    @{outputs('cmp_descripcion_pa')}\n  </td>\n</tr>\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Macroproceso\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_macroproceso')}\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Área\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_area')}\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Unidad\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_unidad')}\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Archivo\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          @{outputs('cmp_nombre_archivo')}\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Link sustento\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          <a href=\"@{body('crear_link_archivo_sustento')?['link']?['webUrl']}\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">\n                            Ver sustento cargado\n                          </a>\n                        </td>\n                      </tr>\n\n                      <tr>\n                        <td style=\"width:210px; padding:10px 12px; border:1px solid #D9D9D6; font-weight:bold;\">\n                          Bitácora\n                        </td>\n                        <td style=\"padding:10px 12px; border:1px solid #D9D9D6;\">\n                          <a href=\"@{body('crear_link_bitacora_sustentos')?['link']?['webUrl']}\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">\n                            Ver bitácora de sustentos\n                          </a>\n                        </td>\n                      </tr>\n\n                    </tbody>\n                  </table>\n                </td>\n              </tr>\n\n              <!-- CONSIDERACIÓN -->\n              <tr>\n                <td style=\"padding:0 30px 24px 30px;\">\n                  <table cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"width:100%; border-collapse:collapse; background:#fff7f8; border-left:6px solid #C8102E; border-top:1px solid #D9D9D6; border-right:1px solid #D9D9D6; border-bottom:1px solid #D9D9D6;\">\n                    <tbody>\n                      <tr>\n                        <td style=\"padding:14px 16px; font-size:14px; line-height:22px; color:#222222;\">\n                          Este registro permite mantener trazabilidad de los sustentos cargados para fines de seguimiento y revisión posterior.\n                        </td>\n                      </tr>\n                    </tbody>\n                  </table>\n                </td>\n              </tr>\n\n              <!-- FOOTER -->\n              <tr>\n                <td style=\"background:#C8102E; color:#ffffff; padding:14px 24px; font-size:12px; line-height:18px; text-align:center;\">\n                  Este mensaje fue generado automáticamente al detectar la carga de un sustento.\n                </td>\n              </tr>\n\n            </tbody>\n          </table>\n        </td>\n      </tr>\n    </tbody>\n  </table>\n</div>",
+                  "emailMessage/Importance": "Normal"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_office365",
+                  "connectionName": "shared_office365-1",
+                  "operationId": "SendEmailV2"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "List_rows_present_in_a_table": {
+              "runAfter": { "cmp_macroproceso": ["Succeeded"] },
+              "metadata": {
+                "01DWH3FEJTBZ6QHFAQPVCJAACNYHWHSQJT": "/Riesgo Operacional/Mapa de riesgos/Mapa de Riesgos principal.xlsx",
+                "tableId": "{00000000-000C-0000-FFFF-FFFF02000000}"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "parameters": {
+                  "source": "sites/mafperu.sharepoint.com,ff2a2bdd-940a-4046-beff-3c0e92a19e00,7cda50b7-d582-4601-af02-dfe7286712e7",
+                  "drive": "b!3Ssq_wqURkC-_zwOkqGeALdQ2nyC1QFGrwLf5yhnEuftYsKsF4R3Rbk3LWR8akpL",
+                  "file": "01DWH3FEJTBZ6QHFAQPVCJAACNYHWHSQJT",
+                  "table": "{00000000-000C-0000-FFFF-FFFF02000000}"
+                },
+                "host": {
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_excelonlinebusiness",
+                  "connectionName": "shared_excelonlinebusiness-1",
+                  "operationId": "GetItems"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            },
+            "cmp_codigo_pa_normalizado": {
+              "runAfter": { "cmp_codigo_pa": ["Succeeded"] },
+              "type": "Compose",
+              "inputs": "@toUpper(\r\n  trim(\r\n    replace(\r\n      replace(\r\n        replace(outputs('cmp_codigo_pa'), ' ', ''),\r\n        'PA–',\r\n        'PA-'\r\n      ),\r\n      'PA—',\r\n      'PA-'\r\n    )\r\n  )\r\n)"
+            },
+            "filtrar_plan_por_codigo_pa": {
+              "runAfter": { "List_rows_present_in_a_table": ["Succeeded"] },
+              "type": "Query",
+              "inputs": {
+                "from": "@body('List_rows_present_in_a_table')?['value']",
+                "where": "@equals(\n  toUpper(\n    trim(\n      replace(\n        replace(\n          replace(\n            string(coalesce(item()?['Cod_x002e_ Plan'], '')),\n            ' ',\n            ''\n          ),\n          'PA–',\n          'PA-'\n        ),\n        'PA—',\n        'PA-'\n      )\n    )\n  ),\n  outputs('cmp_codigo_pa_normalizado')\n)"
+              }
+            },
+            "cmp_descripcion_pa": {
+              "runAfter": { "filtrar_plan_por_codigo_pa": ["Succeeded"] },
+              "type": "Compose",
+              "inputs": "@if(\r\n  greater(length(body('filtrar_plan_por_codigo_pa')), 0),\r\n  coalesce(first(body('filtrar_plan_por_codigo_pa'))?['Descripción del plan'], ''),\r\n  'No encontrado en Mapa de Riesgos'\r\n)"
+            }
+          },
+          "runAfter": {},
+          "else": { "actions": {} },
+          "expression": {
+            "and": [
+              {
+                "equals": [
+                  "@and(\r\n  contains(toLower(triggerOutputs()?['body/{Path}']), 'sustentos pa'),\r\n  contains(toLower(triggerOutputs()?['body/{Path}']), 'pa-')\r\n)",
+                  true
+                ]
+              }
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "39d1f864-5c82-43cb-8e5d-3c132d58af0a"
+          },
+          "type": "If"
+        }
+      },
+      "outputs": {}
+    },
+    "connectionReferences": {
+      "shared_sharepointonline-1": {
+        "connectionName": "shared-sharepointonl-5e76719c-cf5e-4540-bedc-e28636f90164",
+        "source": "Embedded",
+        "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+        "tier": "NotSpecified",
+        "apiName": "sharepointonline",
+        "isProcessSimpleApiReferenceConversionAlreadyDone": false
+      },
+      "shared_sharepointonline-2": {
+        "connectionName": "shared-sharepointonl-c33e5462-b320-479d-9c75-6f25fda59546",
+        "source": "Embedded",
+        "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+        "tier": "NotSpecified",
+        "apiName": "sharepointonline",
+        "isProcessSimpleApiReferenceConversionAlreadyDone": false
+      },
+      "shared_excelonlinebusiness-2": {
+        "connectionName": "shared-excelonlinebu-353dbe7f-4f30-461a-8fa4-d4d50c871a5d",
+        "source": "Embedded",
+        "id": "/providers/Microsoft.PowerApps/apis/shared_excelonlinebusiness",
+        "tier": "NotSpecified",
+        "apiName": "excelonlinebusiness",
+        "isProcessSimpleApiReferenceConversionAlreadyDone": false
+      },
+      "shared_office365-1": {
+        "connectionName": "shared-office365-27d46948-c046-40df-af54-6d58c675adcf",
+        "source": "Embedded",
+        "id": "/providers/Microsoft.PowerApps/apis/shared_office365",
+        "tier": "NotSpecified",
+        "apiName": "office365",
+        "isProcessSimpleApiReferenceConversionAlreadyDone": false
+      },
+      "shared_excelonlinebusiness-1": {
+        "connectionName": "shared-excelonlinebu-16a213f9-e999-47e7-9681-d6b45b8beeba",
+        "source": "Embedded",
+        "id": "/providers/Microsoft.PowerApps/apis/shared_excelonlinebusiness",
+        "tier": "NotSpecified",
+        "apiName": "excelonlinebusiness",
+        "isProcessSimpleApiReferenceConversionAlreadyDone": false
+      }
+    },
+    "flowFailureAlertSubscribed": false,
+    "isManaged": false
+  }
+}
