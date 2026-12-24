@@ -1,0 +1,38 @@
+{
+ "periodo": "noviembre 2026",
+ "mes": "noviembre",
+ "anio": "2026",
+ "fecha_envio_inicial": "2026-12-23",
+ "fecha_recordatorio_3": "2026-12-24",
+ "fecha_recordatorio_5": "2026-12-31",
+ "fecha_corte_resumen": "2026-12-30",
+ "fecha_plazo": "30/12/2026",
+ "estado": "ACTIVO",
+ "recordatorio_3_enviado": false,
+ "recordatorio_5_enviado": false,
+ "resumen_cierre_enviado": false,
+ "destinatarios": [
+  {
+   "periodo": "noviembre 2026",
+   "mes": "noviembre",
+   "anio": "2026",
+   "cod_area": "99",
+   "area": "PRUEBA",
+   "responsable": "Responsable PRUEBA",
+   "to": "jlicla@mafperu.com",
+   "cc": "",
+   "frecuencia": "Mensual",
+   "estado": "PRUEBA",
+   "evidencias": "Archivo de prueba (no real)",
+   "ruta_sustentos": "/Documentos Compartidos/Riesgo Operacional/Seguimiento KRIs/2026/99. PRUEBA/12. Diciembre/Sustentos",
+   "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgASC4lFWGVSTospBYSo8kf3AYcCgmHe1Kspq-49uJMZ4fg",
+   "requiere_subcarpetas": "False",
+   "ruta_sustentos_seguros": "",
+   "url_sustentos_seguros": "",
+   "ruta_sustentos_gps": "",
+   "url_sustentos_gps": "",
+   "recordatorio_3_enviado": false,
+   "recordatorio_5_enviado": false
+  }
+ ]
+}

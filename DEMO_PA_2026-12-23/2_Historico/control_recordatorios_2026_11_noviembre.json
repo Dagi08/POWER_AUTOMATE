@@ -1,0 +1,3316 @@
+{
+  "periodo": "noviembre 2026",
+  "mes": "noviembre",
+  "anio": "2026",
+  "fecha_envio_inicial": "2026-12-18T00:00:00Z",
+  "fecha_recordatorio_3": "2026-12-23T00:00:00Z",
+  "fecha_recordatorio_5": "2026-12-25T00:00:00Z",
+  "fecha_corte_resumen": "2026-12-24",
+  "fecha_plazo": "2026-12-25T00:00:00Z",
+  "estado": "CERRADO",
+  "recordatorio_3_enviado": true,
+  "recordatorio_5_enviado": true,
+  "resumen_cierre_enviado": false,
+  "destinatarios": [
+    {
+      "responsable": "Bambarén Ángeles Mayra Amparo",
+      "to": "mbambaren@mafperu.com",
+      "cc": "vmuniz@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:49:41",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "mbambaren@mafperu.com",
+          "responsable": "Bambarén Ángeles Mayra Amparo",
+          "correo_dueno": "vmuniz@mafperu.com",
+          "dueno": "Muñiz Otero Valeria Paola",
+          "estado": "PENDIENTE",
+          "fecha": "2027-05-31",
+          "plan": "PA-0025",
+          "proceso": "N03.04. Gestión de GPS",
+          "unidad": "Seguros",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Productos y Marketing",
+          "cod_plan": "PA-0025"
+        },
+        {
+          "correo": "mbambaren@mafperu.com",
+          "responsable": "Bambarén Ángeles Mayra Amparo",
+          "correo_dueno": "vmuniz@mafperu.com",
+          "dueno": "Muñiz Otero Valeria Paola",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0037",
+          "proceso": "N03.06. Post Activación - Seguros",
+          "unidad": "Seguros",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Productos y Marketing",
+          "cod_plan": "PA-0037"
+        }
+      ],
+      "links_html": "<li><b>Seguros:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQAVehnomw_wTpuwdVIuOWLmAbd8vnoSOpoH9O9DXuQ-Vok\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCtU-u4cpX6RYfw4skT5vGgAcvygBZ7q_tKVn16HhhIpOQ\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Rivera Leyva Carlos Renato",
+      "to": "crivera@mafperu.com",
+      "cc": "jpicoaga@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:49:45",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "crivera@mafperu.com",
+          "responsable": "Rivera Leyva Carlos Renato",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-09-30",
+          "plan": "PA-0080",
+          "proceso": "S08.02. Gestión del Riesgo de Crédito",
+          "unidad": "Créditos",
+          "macroproceso": "S08. Gestión de Riesgos",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0080"
+        },
+        {
+          "correo": "crivera@mafperu.com",
+          "responsable": "Rivera Leyva Carlos Renato",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-04-30",
+          "plan": "PA-0183",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0183"
+        },
+        {
+          "correo": "crivera@mafperu.com",
+          "responsable": "Rivera Leyva Carlos Renato",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-04-30",
+          "plan": "PA-0184",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0184"
+        }
+      ],
+      "links_html": "<li><b>Créditos:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDTos2fzf1aS5hiKplU4LJ6Abgv9PwwjlJ6Cs9h5FHk1YU\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBXk-BWE97nRbon6qS5iY0bASQ98VvLi6DAXEdbgpz4Kpc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Masuda Caceres Akira Elias",
+      "to": "amasuda@mafperu.com",
+      "cc": "mmatos@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:49:49",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0086",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0086"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0087",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0087"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0156",
+          "proceso": "S05.04. Desvinculación del Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0156"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0157",
+          "proceso": "S05.04. Desvinculación del Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0157"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0165",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0165"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0166",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0166"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0167",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0167"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0168",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0168"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0169",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0169"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0170",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0170"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0171",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0171"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0172",
+          "proceso": "S05.03. Administración de Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0172"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0173",
+          "proceso": "S05.04. Desvinculación del Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0173"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0174",
+          "proceso": "S05.04. Desvinculación del Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0174"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0175",
+          "proceso": "S05.04. Desvinculación del Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0175"
+        },
+        {
+          "correo": "amasuda@mafperu.com",
+          "responsable": "Masuda Caceres Akira Elias",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0176",
+          "proceso": "S05.04. Desvinculación del Personal",
+          "unidad": "Nómina Y Administración De Personal",
+          "macroproceso": "S05. Gestión del Capital Humano",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0176"
+        }
+      ],
+      "links_html": "<li><b>Nómina Y Administración De Personal:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDjSf8MxnmlQ567bxuT2s8cARumEfpE-7UjTE_zS-i10HY\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC0Y-1LCQtQR704yMvOjBs_AdgKwyECxfffg9tzOBuM56g\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Tovar Silva Arturo Victor",
+      "to": "atovar@mafperu.com",
+      "cc": "",
+      "fecha_envio_inicial": "2026-12-18T08:49:52",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "atovar@mafperu.com",
+          "responsable": "Tovar Silva Arturo Victor",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0088",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Red Toyota",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Ventas",
+          "cod_plan": "PA-0088"
+        },
+        {
+          "correo": "atovar@mafperu.com",
+          "responsable": "Tovar Silva Arturo Victor",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-30",
+          "plan": "PA-0089",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Red Toyota",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Ventas",
+          "cod_plan": "PA-0089"
+        }
+      ],
+      "links_html": "<li><b>Red Toyota:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQAR3lYHHg2nRoyk_nLDxP09AePUU0ljS8Nog2X2HIHNmTc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCuELGI3MeSTp8FSTFwgCOQAVuY9aLowSpTWukhtV4ZxOA\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Aramayo Gómez Maria Gracia",
+      "to": "maramayo@mafperu.com",
+      "cc": "vmuniz@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:49:55",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "maramayo@mafperu.com",
+          "responsable": "Aramayo Gómez Maria Gracia",
+          "correo_dueno": "vmuniz@mafperu.com",
+          "dueno": "Muñiz Otero Valeria Paola",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-30",
+          "plan": "PA-0090",
+          "proceso": "N01.01. Planificación , Diseño  e Implementación de Productos",
+          "unidad": "Productos",
+          "macroproceso": "N01. Desarrollo y Gestión de Productos",
+          "area": "Productos Y Marketing",
+          "cod_plan": "PA-0090"
+        }
+      ],
+      "links_html": "<li><b>Productos:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQC_NxMec6WERrfKUxAmEcQkATjHrOGZ8mWrIsXGnq0pC9Q\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCOQgO4r5hgSrvC7jY53x-hAc8fWESMCUTGwQrfGW26FnI\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Arbulú Ramirez Jose Antonio",
+      "to": "jarbulu@mafperu.com",
+      "cc": "",
+      "fecha_envio_inicial": "2026-12-18T08:49:58",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "jarbulu@mafperu.com",
+          "responsable": "Arbulú Ramirez Jose Antonio",
+          "correo_dueno": "jarbulu@mafperu.com",
+          "dueno": "Arbulú Ramirez Jose Antonio",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0096",
+          "proceso": "S11.01. Prevención Anticorrupción",
+          "unidad": "Plaft",
+          "macroproceso": "S11. Prevención Anticorrupción",
+          "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+          "cod_plan": "PA-0096"
+        },
+        {
+          "correo": "jarbulu@mafperu.com",
+          "responsable": "Arbulú Ramirez Jose Antonio",
+          "correo_dueno": "jarbulu@mafperu.com",
+          "dueno": "Arbulú Ramirez Jose Antonio",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0097",
+          "proceso": "S11.01. Prevención Anticorrupción",
+          "unidad": "Plaft",
+          "macroproceso": "S11. Prevención Anticorrupción",
+          "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+          "cod_plan": "PA-0097"
+        },
+        {
+          "correo": "jarbulu@mafperu.com",
+          "responsable": "Arbulú Ramirez Jose Antonio",
+          "correo_dueno": "jarbulu@mafperu.com",
+          "dueno": "Arbulú Ramirez Jose Antonio",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0098",
+          "proceso": "S11.01. Prevención Anticorrupción",
+          "unidad": "Plaft",
+          "macroproceso": "S11. Prevención Anticorrupción",
+          "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+          "cod_plan": "PA-0098"
+        },
+        {
+          "correo": "jarbulu@mafperu.com",
+          "responsable": "Arbulú Ramirez Jose Antonio",
+          "correo_dueno": "jarbulu@mafperu.com",
+          "dueno": "Arbulú Ramirez Jose Antonio",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-30",
+          "plan": "PA-0301",
+          "proceso": "S13.01. Gestión LAFT",
+          "unidad": "Plaft",
+          "macroproceso": "S13. Gestión LAFT",
+          "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+          "cod_plan": "PA-0301"
+        },
+        {
+          "correo": "jarbulu@mafperu.com",
+          "responsable": "Arbulú Ramirez Jose Antonio",
+          "correo_dueno": "jarbulu@mafperu.com",
+          "dueno": "Arbulú Ramirez Jose Antonio",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-30",
+          "plan": "PA-0303",
+          "proceso": "S13.01. Gestión LAFT",
+          "unidad": "Plaft",
+          "macroproceso": "S13. Gestión LAFT",
+          "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+          "cod_plan": "PA-0303"
+        }
+      ],
+      "links_html": "<li><b>Plaft:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQD0kh3JR5pfRbi9ytV9pKUXAZAtU1_ktPTk4znH6vz4ClQ\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgABi5101xguSbd9zkmoc4dtAZk45l4Ttm9lBtZlCzcVKEk\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Labenita Pickling Gonzalo Martin",
+      "to": "glabenita@mafperu.com",
+      "cc": "",
+      "fecha_envio_inicial": "2026-12-18T08:50:01",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "glabenita@mafperu.com",
+          "responsable": "Labenita Pickling Gonzalo Martin",
+          "correo_dueno": "glabenita@mafperu.com",
+          "dueno": "Labenita Pickling Gonzalo Martin",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0102",
+          "proceso": "S09.01. Gestión Legal",
+          "unidad": "Legal",
+          "macroproceso": "S09. Gestión Legal",
+          "area": "Legal",
+          "cod_plan": "PA-0102"
+        },
+        {
+          "correo": "glabenita@mafperu.com",
+          "responsable": "Labenita Pickling Gonzalo Martin",
+          "correo_dueno": "glabenita@mafperu.com",
+          "dueno": "Labenita Pickling Gonzalo Martin",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0103",
+          "proceso": "S09.01. Gestión Legal",
+          "unidad": "Legal",
+          "macroproceso": "S09. Gestión Legal",
+          "area": "Legal",
+          "cod_plan": "PA-0103"
+        }
+      ],
+      "links_html": "<li><b>Legal:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCZs4Prb48uQK5JwsQpBBo_AYoOVX1eDSzS5XR86mCYemg\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDkBjNY83tpQZp8LSzf7h-4AVPG8qFXt8kUQQaM6TN5sQg\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Drago Morante Claudia Ines",
+      "to": "cdrago@mafperu.com",
+      "cc": "",
+      "fecha_envio_inicial": "2026-12-18T08:50:03",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "cdrago@mafperu.com",
+          "responsable": "Drago Morante Claudia Ines",
+          "correo_dueno": "cdrago@mafperu.com",
+          "dueno": "Drago Morante Claudia Ines",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0112",
+          "proceso": "C02.01. Gobierno Corporativo",
+          "unidad": "Alta Gerencia",
+          "macroproceso": "C02. Gestión Corporativa",
+          "area": "Gerencia General",
+          "cod_plan": "PA-0112"
+        },
+        {
+          "correo": "cdrago@mafperu.com",
+          "responsable": "Drago Morante Claudia Ines",
+          "correo_dueno": "cdrago@mafperu.com",
+          "dueno": "Drago Morante Claudia Ines",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0113",
+          "proceso": "C02.01. Gobierno Corporativo",
+          "unidad": "Alta Gerencia",
+          "macroproceso": "C02. Gestión Corporativa",
+          "area": "Gerencia General",
+          "cod_plan": "PA-0113"
+        }
+      ],
+      "links_html": "<li><b>Alta Gerencia:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCRmipXTVkyQIRnLROHeE-0AXhmOI5E4KVC5vV5Y3G-0gY\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBA8Yc7ozy7SKaUISzXOeeSAZlrBCGqy1sxUMVRfiCOGoM\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Ramirez Miranda Luis Alberto",
+      "to": "lramirez@mafperu.com",
+      "cc": "jpicoaga@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:06",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "lramirez@mafperu.com",
+          "responsable": "Ramirez Miranda Luis Alberto",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-01-29",
+          "plan": "PA-0121",
+          "proceso": "S08.04. Gestión del Riesgo de Mercado",
+          "unidad": "Finanzas",
+          "macroproceso": "S08. Gestión de Riesgos",
+          "area": "Finanzas",
+          "cod_plan": "PA-0121"
+        },
+        {
+          "correo": "lramirez@mafperu.com",
+          "responsable": "Ramirez Miranda Luis Alberto",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-01-29",
+          "plan": "PA-0122",
+          "proceso": "S08.03. Gestión del Riesgo de Liquidez",
+          "unidad": "Finanzas",
+          "macroproceso": "S08. Gestión de Riesgos",
+          "area": "Finanzas",
+          "cod_plan": "PA-0122"
+        }
+      ],
+      "links_html": "<li><b>Finanzas:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQA3dflkbtsXRKCAWZIgnw79AaGONrjD72MAY-ZCkp9kGIY\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDFag49sjbiSIZG9WNt44V_AU_WXBd67KrZFG3HQm1VLf8\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Ramos Hoyos Nixon Heyner",
+      "to": "nramos@mafperu.com",
+      "cc": "jpicoaga@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:09",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "nramos@mafperu.com",
+          "responsable": "Ramos Hoyos Nixon Heyner",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-06-30",
+          "plan": "PA-0123",
+          "proceso": "S08.02. Gestión del Riesgo de Crédito",
+          "unidad": "Riesgo De Crédito Mercado Y Liquidez",
+          "macroproceso": "S08. Gestión de Riesgos",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0123"
+        }
+      ],
+      "links_html": "<li><b>Riesgo De Crédito Mercado Y Liquidez:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBZMl9EQvxaSIWe8R_tY2ayATYCqdkvQt9VeDFeTWjl4XY\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDNCTT6-kioSZVL5rv7x2XWAa6mch0nHz5s8aIh34RL3cM\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "De La Cruz Pucuhuayla Julissa Ana",
+      "to": "jdelacruz@mafperu.com",
+      "cc": "mmatos@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:11",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "jdelacruz@mafperu.com",
+          "responsable": "De La Cruz Pucuhuayla Julissa Ana",
+          "correo_dueno": "mmatos@mafperu.com",
+          "dueno": "Matos Conde Magaly",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0124",
+          "proceso": "S06.02. Gestión de Custodia de Documentos Generales",
+          "unidad": "Administración Y Compras",
+          "macroproceso": "S06. Gestión de Administración",
+          "area": "Gestiones Humanas Y Administración",
+          "cod_plan": "PA-0124"
+        }
+      ],
+      "links_html": "<li><b>Administración Y Compras:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQAmByZb6TvdQLih2CvbxGhqARWT80LSsxwhGtgkwhLCLUk\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCaMRp2FpPLTK_3b9nr5lnOAcq0WBfAO_de5N3G6nOtGT0\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Vidal Llontop Bertha Grimanesa",
+      "to": "bvidal@mafperu.com",
+      "cc": "vmuniz@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:13",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "bvidal@mafperu.com",
+          "responsable": "Vidal Llontop Bertha Grimanesa",
+          "correo_dueno": "vmuniz@mafperu.com",
+          "dueno": "Muñiz Otero Valeria Paola",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0133",
+          "proceso": "N03.05. Gestión de Siniestros",
+          "unidad": "Seguros",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Productos Y Marketing",
+          "cod_plan": "PA-0133"
+        },
+        {
+          "correo": "bvidal@mafperu.com",
+          "responsable": "Vidal Llontop Bertha Grimanesa",
+          "correo_dueno": "vmuniz@mafperu.com",
+          "dueno": "Muñiz Otero Valeria Paola",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0134",
+          "proceso": "N03.05. Gestión de Siniestros",
+          "unidad": "Seguros",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Productos Y Marketing",
+          "cod_plan": "PA-0134"
+        },
+        {
+          "correo": "bvidal@mafperu.com",
+          "responsable": "Vidal Llontop Bertha Grimanesa",
+          "correo_dueno": "vmuniz@mafperu.com",
+          "dueno": "Muñiz Otero Valeria Paola",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0135",
+          "proceso": "N03.05. Gestión de Siniestros",
+          "unidad": "Seguros",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Productos Y Marketing",
+          "cod_plan": "PA-0135"
+        },
+        {
+          "correo": "bvidal@mafperu.com",
+          "responsable": "Vidal Llontop Bertha Grimanesa",
+          "correo_dueno": "vmuniz@mafperu.com",
+          "dueno": "Muñiz Otero Valeria Paola",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0136",
+          "proceso": "N03.05. Gestión de Siniestros",
+          "unidad": "Seguros",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Productos Y Marketing",
+          "cod_plan": "PA-0136"
+        }
+      ],
+      "links_html": "<li><b>Seguros:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQAVehnomw_wTpuwdVIuOWLmAbd8vnoSOpoH9O9DXuQ-Vok\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCtU-u4cpX6RYfw4skT5vGgAcvygBZ7q_tKVn16HhhIpOQ\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Mueras Villazana Criss Anghela",
+      "to": "cmueras@mafperu.com",
+      "cc": "lramirez@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:17",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0138",
+          "proceso": "S01.01. Gestión Presupuestaria",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0138"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0139",
+          "proceso": "S01.01. Gestión Presupuestaria",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0139"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0140",
+          "proceso": "S01.01. Gestión Presupuestaria",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0140"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0141",
+          "proceso": "S01.01. Gestión Presupuestaria",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0141"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0142",
+          "proceso": "S01.01. Gestión Presupuestaria",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0142"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0143",
+          "proceso": "S01.02. Elaboración, Seguimiento y Control Financiero",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0143"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2027-02-28",
+          "plan": "PA-0144",
+          "proceso": "S01.02. Elaboración, Seguimiento y Control Financiero",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0144"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0145",
+          "proceso": "S01.02. Elaboración, Seguimiento y Control Financiero",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0145"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0146",
+          "proceso": "S01.02. Elaboración, Seguimiento y Control Financiero",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0146"
+        },
+        {
+          "correo": "cmueras@mafperu.com",
+          "responsable": "Mueras Villazana Criss Anghela",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2027-02-28",
+          "plan": "PA-0147",
+          "proceso": "S01.02. Elaboración, Seguimiento y Control Financiero",
+          "unidad": "Planeamiento Financiero Y Pricing",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0147"
+        }
+      ],
+      "links_html": "<li><b>Planeamiento Financiero Y Pricing:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCKzX7GP3VtSY1Y5kkumtDHAbJNa_9y_bTl8nhlk5ee3jE\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC6C9p-SlOwT67Jr1GY7XDxAfFK6k7pldaR8uWqxlHVX8Y\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Ramirez Gavino Daisy Tania",
+      "to": "dramirez@mafperu.com",
+      "cc": "jlucero@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:21",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0149",
+          "proceso": "S02.04. Conciliación Bancarias",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0149"
+        },
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0150",
+          "proceso": "S02.04. Conciliación Bancarias",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0150"
+        },
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0151",
+          "proceso": "S02.04. Conciliación Bancarias",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0151"
+        },
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0152",
+          "proceso": "S02.02. Elaboración de Informes Contables",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0152"
+        },
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0178",
+          "proceso": "S02.03. Consolidación de Registros Contables",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0178"
+        },
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0179",
+          "proceso": "S02.03. Consolidación de Registros Contables",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0179"
+        },
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0180",
+          "proceso": "S02.03. Consolidación de Registros Contables",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0180"
+        },
+        {
+          "correo": "dramirez@mafperu.com",
+          "responsable": "Ramirez Gavino Daisy Tania",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2027-02-28",
+          "plan": "PA-0181",
+          "proceso": "S02.03. Consolidación de Registros Contables",
+          "unidad": "Contable",
+          "macroproceso": "S02. Gestión Contable",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0181"
+        }
+      ],
+      "links_html": "<li><b>Contable:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDEqmTzkHhlTLvMu0cMcM5CASvt2eJljjLeSS8MDGOpEf8\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBx7-QnVNSXTLJ60XZd582VAaaPElinmcBUGZOL286-wXk\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+      "to": "calbuquerque@mafperu.com",
+      "cc": "jpicoaga@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:25",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "calbuquerque@mafperu.com",
+          "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-01-31",
+          "plan": "PA-0153",
+          "proceso": "S08.02. Gestión del Riesgo de Crédito",
+          "unidad": "Riesgo De Modelo",
+          "macroproceso": "S08. Gestión de Riesgos",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0153"
+        },
+        {
+          "correo": "calbuquerque@mafperu.com",
+          "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0154",
+          "proceso": "S08.02. Gestión del Riesgo de Crédito",
+          "unidad": "Riesgo De Modelo",
+          "macroproceso": "S08. Gestión de Riesgos",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0154"
+        },
+        {
+          "correo": "calbuquerque@mafperu.com",
+          "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0155",
+          "proceso": "S08.02. Gestión del Riesgo de Crédito",
+          "unidad": "Riesgo De Modelo",
+          "macroproceso": "S08. Gestión de Riesgos",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0155"
+        },
+        {
+          "correo": "calbuquerque@mafperu.com",
+          "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-30",
+          "plan": "PA-0313",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Riesgo De Modelo",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0313"
+        },
+        {
+          "correo": "calbuquerque@mafperu.com",
+          "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0318",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Riesgo De Modelo",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0318"
+        },
+        {
+          "correo": "calbuquerque@mafperu.com",
+          "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0320",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Riesgo De Modelo",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0320"
+        },
+        {
+          "correo": "calbuquerque@mafperu.com",
+          "responsable": "Albuquerque Cabrejo Carlos Alfonso",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-30",
+          "plan": "PA-0321",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Riesgo De Modelo",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0321"
+        }
+      ],
+      "links_html": "<li><b>Riesgo De Modelo:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQC4Bzrm1DOOTqSFE3YwnWzVAWbeHaC_biY4lEx9LvmpOEI\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAaGo7k-EMOSpM0QNoPSQPaAQIE_0z3I-5oIWDgTvsHr80\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Lucero Quispe Judith Marivel",
+      "to": "jlucero@mafperu.com",
+      "cc": "cpflucker@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:28",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "jlucero@mafperu.com",
+          "responsable": "Lucero Quispe Judith Marivel",
+          "correo_dueno": "cpflucker@mafperu.com",
+          "dueno": "Pflucker Zevallos Carlos Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0161",
+          "proceso": "N05.01. Gestión Post Venta",
+          "unidad": "Contabilidad",
+          "macroproceso": "N05. Gestión del Servicio al Cliente",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0161"
+        }
+      ],
+      "links_html": "<li><b>Contabilidad:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCvGCOV5KTeQpPFOprh2vW6AYr_Dcniu3qRgEZW84YXYf8\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCfeUhaAiwER4Y7N1Mr2iZ5ARdGjuCmwlWjzTlWyXV4xj8\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Rosales Matos Winnie Solange",
+      "to": "wrosales@mafperu.com",
+      "cc": "cpflucker@mafperu.com;atovar@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:32",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "wrosales@mafperu.com",
+          "responsable": "Rosales Matos Winnie Solange",
+          "correo_dueno": "cpflucker@mafperu.com",
+          "dueno": "Pflucker Zevallos Carlos Alberto",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0163",
+          "proceso": "N05.01. Gestión Post Venta",
+          "unidad": "Desarrollo Y Proyectos Digitales",
+          "macroproceso": "N05. Gestión del Servicio al Cliente",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0163"
+        },
+        {
+          "correo": "wrosales@mafperu.com",
+          "responsable": "Rosales Matos Winnie Solange",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2025-12-31",
+          "plan": "PA-0222",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Desarrollo Y Proyectos Digitales",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0222"
+        },
+        {
+          "correo": "wrosales@mafperu.com",
+          "responsable": "Rosales Matos Winnie Solange",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-09",
+          "plan": "PA-0223",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Desarrollo Y Proyectos Digitales",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0223"
+        },
+        {
+          "correo": "wrosales@mafperu.com",
+          "responsable": "Rosales Matos Winnie Solange",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-16",
+          "plan": "PA-0232",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Desarrollo Y Proyectos Digitales",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0232"
+        },
+        {
+          "correo": "wrosales@mafperu.com",
+          "responsable": "Rosales Matos Winnie Solange",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-11",
+          "plan": "PA-0247",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Desarrollo Y Proyectos Digitales",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0247"
+        }
+      ],
+      "links_html": "<li><b>Desarrollo Y Proyectos Digitales:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCzW80UrJJLSKMETAKiKk_6AVrvDL72fBV2H15krpl0B-E\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA_AA3iadHORLfCwzgZ3RTbAebhqiy11pGHOxVJCcZv4gc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Chavez Banda Dayana Fabiola",
+      "to": "dchavez@mafperu.com",
+      "cc": "cpflucker@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:35",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "dchavez@mafperu.com",
+          "responsable": "Chavez Banda Dayana Fabiola",
+          "correo_dueno": "cpflucker@mafperu.com",
+          "dueno": "Pflucker Zevallos Carlos Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2027-02-26",
+          "plan": "PA-0164",
+          "proceso": "N05.01. Gestión Post Venta",
+          "unidad": "Diseño De Procesos",
+          "macroproceso": "N05. Gestión del Servicio al Cliente",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0164"
+        }
+      ],
+      "links_html": "<li><b>Diseño De Procesos:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDjPqE-jLXuTZs-RFdB4ILYATA4GWcN8YVdH39ypFeKfjo\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAeE4ov0yy8QIlpzRgVmbefAQYrYQ2S9LTskAVHHnIgBTc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Vargas Morales Willy Alejandro",
+      "to": "avargas@mafperu.com",
+      "cc": "",
+      "fecha_envio_inicial": "2026-12-18T08:50:37",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "avargas@mafperu.com",
+          "responsable": "Vargas Morales Willy Alejandro",
+          "correo_dueno": "avargas@mafperu.com",
+          "dueno": "Vargas Morales Willy Alejandro",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-24",
+          "plan": "PA-0177",
+          "proceso": "C01.01. Planificación Estratégica",
+          "unidad": "Planificación Estratégica",
+          "macroproceso": "C01. Planificación Estratégica",
+          "area": "Planificación Estratégica",
+          "cod_plan": "PA-0177"
+        }
+      ],
+      "links_html": "<li><b>Planificación Estratégica:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBI6yEJgelERaGZNP-FaxdYATuvEh3Mpby0judj0i0yMG8\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCbDFz9OhtcS7W2w1-vZZDfAcaurSRcVTHzsKjbzgeDRfE\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Choque Tejada Mayra Del Pilar",
+      "to": "mchoque@mafperu.com",
+      "cc": "jlucero@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:40",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "mchoque@mafperu.com",
+          "responsable": "Choque Tejada Mayra Del Pilar",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-01",
+          "plan": "PA-0185",
+          "proceso": "N03.09. Post Activación - Gestión de Productos y Garantías",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0185"
+        }
+      ],
+      "links_html": "<li><b>Operaciones:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBGAzVdgCKSS5irsxhPjv2yAQXD0btO_alZVe5S27oR8e4\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBPErfEMrlcR4Bf3zonITELATTH3NAn8E85VTT9LaVSTfk\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Pastor Perez Ruben",
+      "to": "rpastor@mafperu.com",
+      "cc": "lrojas@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:43",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "rpastor@mafperu.com",
+          "responsable": "Pastor Perez Ruben",
+          "correo_dueno": "lrojas@mafperu.com",
+          "dueno": "Rojas Acuña Luis Arturo",
+          "estado": "PENDIENTE",
+          "fecha": "2027-02-28",
+          "plan": "PA-0189",
+          "proceso": "N04.01. Gestión de Cobranza Preventiva y Prejudicial",
+          "unidad": "Gestión De Soluciones De Pago",
+          "macroproceso": "N04. Soluciones de Pago",
+          "area": "Soluciones De Pago",
+          "cod_plan": "PA-0189"
+        },
+        {
+          "correo": "rpastor@mafperu.com",
+          "responsable": "Pastor Perez Ruben",
+          "correo_dueno": "lrojas@mafperu.com",
+          "dueno": "Rojas Acuña Luis Arturo",
+          "estado": "PENDIENTE",
+          "fecha": "2027-02-28",
+          "plan": "PA-0190",
+          "proceso": "N04.01. Gestión de Cobranza Preventiva y Prejudicial",
+          "unidad": "Gestión De Soluciones De Pago",
+          "macroproceso": "N04. Soluciones de Pago",
+          "area": "Soluciones De Pago",
+          "cod_plan": "PA-0190"
+        }
+      ],
+      "links_html": "<li><b>Gestión De Soluciones De Pago:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDDPnYqiRbmRZuuy9FP5Ly6Af5Si_QST1Z2XK524YmIe_s\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAUhexgoxfHTL47VWtTyOIwAZOkx4HBCsB4WCEMo1sMECc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Salazar Ramos Fiorella Margot",
+      "to": "fsalazar@mafperu.com",
+      "cc": "cpflucker@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:45",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "fsalazar@mafperu.com",
+          "responsable": "Salazar Ramos Fiorella Margot",
+          "correo_dueno": "cpflucker@mafperu.com",
+          "dueno": "Pflucker Zevallos Carlos Alberto",
+          "estado": "PENDIENTE",
+          "fecha": "2027-01-31",
+          "plan": "PA-0191",
+          "proceso": "Administración de Canales",
+          "unidad": "Retención Y Omnicanalidad",
+          "macroproceso": "Gestión de Canales de Atención",
+          "area": "Experiencia Del Cliente",
+          "cod_plan": "PA-0191"
+        }
+      ],
+      "links_html": "<li><b>Retención Y Omnicanalidad:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQChNrqEKoxARplgjOYJEZ_-ASFda91h7zXC8edWM_3Ammo\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAwgGKYLOPBTLeQ1iNw5S9pAUeQlSSBgjoGj_aO8U9khZs\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Aleman Ruidias Frank Alonso",
+      "to": "faleman@mafperu.com",
+      "cc": "lramirez@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:49",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "faleman@mafperu.com",
+          "responsable": "Aleman Ruidias Frank Alonso",
+          "correo_dueno": "lramirez@mafperu.com",
+          "dueno": "Ramirez Miranda Luis Alberto",
+          "estado": "VENCIDO",
+          "fecha": "2025-05-31",
+          "plan": "PA-0196",
+          "proceso": "S01.04. Gestión de Operaciones de Tesorería",
+          "unidad": "Tesorería Y Control Financiero",
+          "macroproceso": "S01. Gestión Financiera",
+          "area": "Finanzas",
+          "cod_plan": "PA-0196"
+        }
+      ],
+      "links_html": "<li><b>Tesorería Y Control Financiero:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBzNIhyfkwXQ6-ceXlEsuNtAXUgTfwETijq3ocDyaykcNI\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBQCx4t0SsHQLxu7h2Y5tMvAe55Kj1DVOzNxL0qb6UnZ1Y\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Ortiz Castillo Luis Fernando",
+      "to": "lortiz@mafperu.com",
+      "cc": "atovar@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:52",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "lortiz@mafperu.com",
+          "responsable": "Ortiz Castillo Luis Fernando",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-09",
+          "plan": "PA-0228",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Desarrollo Y Proyectos Digitales",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0228"
+        },
+        {
+          "correo": "lortiz@mafperu.com",
+          "responsable": "Ortiz Castillo Luis Fernando",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-11",
+          "plan": "PA-0252",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "Desarrollo Y Proyectos Digitales",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0252"
+        }
+      ],
+      "links_html": "<li><b>Desarrollo Y Proyectos Digitales:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCzW80UrJJLSKMETAKiKk_6AVrvDL72fBV2H15krpl0B-E\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA_AA3iadHORLfCwzgZ3RTbAebhqiy11pGHOxVJCcZv4gc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Moya Ramos Eber",
+      "to": "emoya@mafperu.com",
+      "cc": "atovar@mafperu.com;jreyes@mafperu.com;jpicoaga@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:55",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-11",
+          "plan": "PA-0229",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0229"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-11",
+          "plan": "PA-0233",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0233"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "atovar@mafperu.com",
+          "dueno": "Tovar Silva Arturo Victor",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-31",
+          "plan": "PA-0236",
+          "proceso": "N02.03. Gestión de la Venta",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "N02. Comercialización y Venta",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0236"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0269",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0269"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-30",
+          "plan": "PA-0305",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0305"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-30",
+          "plan": "PA-0306",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0306"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-30",
+          "plan": "PA-0307",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0307"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-30",
+          "plan": "PA-0308",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0308"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-15",
+          "plan": "PA-0309",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0309"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-30",
+          "plan": "PA-0310",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0310"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-07-15",
+          "plan": "PA-0311",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0311"
+        },
+        {
+          "correo": "emoya@mafperu.com",
+          "responsable": "Moya Ramos Eber",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-07-15",
+          "plan": "PA-0312",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "It Operaciones Y Seguridad",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0312"
+        }
+      ],
+      "links_html": "<li><b>It Operaciones Y Seguridad:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQD_3uHFoi1GRKjdTReLD5jWAT6mTZHdtbJPD46pfWTq6Gw\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCO53DViDsgTpGxoApa6dcnAeqMEGSDL86TolcjDj4eYM0\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Garcia Valqui Paris David",
+      "to": "pgarcia@mafperu.com",
+      "cc": "jreyes@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:50:58",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "pgarcia@mafperu.com",
+          "responsable": "Garcia Valqui Paris David",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0271",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "Diseño De Procesos",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0271"
+        },
+        {
+          "correo": "pgarcia@mafperu.com",
+          "responsable": "Garcia Valqui Paris David",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0272",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "Diseño De Procesos",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0272"
+        },
+        {
+          "correo": "pgarcia@mafperu.com",
+          "responsable": "Garcia Valqui Paris David",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0274",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "Diseño De Procesos",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0274"
+        },
+        {
+          "correo": "pgarcia@mafperu.com",
+          "responsable": "Garcia Valqui Paris David",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0275",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "Diseño De Procesos",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0275"
+        },
+        {
+          "correo": "pgarcia@mafperu.com",
+          "responsable": "Garcia Valqui Paris David",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0276",
+          "proceso": "S03.04. Gestión de Infraestructura",
+          "unidad": "Diseño De Procesos",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0276"
+        }
+      ],
+      "links_html": "<li><b>Diseño De Procesos:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDjPqE-jLXuTZs-RFdB4ILYATA4GWcN8YVdH39ypFeKfjo\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAeE4ov0yy8QIlpzRgVmbefAQYrYQ2S9LTskAVHHnIgBTc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Palomino Cañahueri Luis Enrique",
+      "to": "lpalomino@mafperu.com",
+      "cc": "jreyes@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:51:02",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "lpalomino@mafperu.com",
+          "responsable": "Palomino Cañahueri Luis Enrique",
+          "correo_dueno": "jreyes@mafperu.com",
+          "dueno": "Reyes Rios José Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-31",
+          "plan": "PA-0293",
+          "proceso": "S03.02. Desarrollo e Implementación de Aplicaciones",
+          "unidad": "Diseño De Procesos",
+          "macroproceso": "S03. Gestión de TI",
+          "area": "Tecnología Y Data",
+          "cod_plan": "PA-0293"
+        }
+      ],
+      "links_html": "<li><b>Diseño De Procesos:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDjPqE-jLXuTZs-RFdB4ILYATA4GWcN8YVdH39ypFeKfjo\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAeE4ov0yy8QIlpzRgVmbefAQYrYQ2S9LTskAVHHnIgBTc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Masias Farfan Miguel Alexi",
+      "to": "mmasias@mafperu.com",
+      "cc": "jpicoaga@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:51:06",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "mmasias@mafperu.com",
+          "responsable": "Masias Farfan Miguel Alexi",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0295",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0295"
+        },
+        {
+          "correo": "mmasias@mafperu.com",
+          "responsable": "Masias Farfan Miguel Alexi",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0296",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0296"
+        },
+        {
+          "correo": "mmasias@mafperu.com",
+          "responsable": "Masias Farfan Miguel Alexi",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0297",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0297"
+        },
+        {
+          "correo": "mmasias@mafperu.com",
+          "responsable": "Masias Farfan Miguel Alexi",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0298",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0298"
+        }
+      ],
+      "links_html": "<li><b>Créditos:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDTos2fzf1aS5hiKplU4LJ6Abgv9PwwjlJ6Cs9h5FHk1YU\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBXk-BWE97nRbon6qS5iY0bASQ98VvLi6DAXEdbgpz4Kpc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Vargas Alfaro Christian Jesús",
+      "to": "cvargas@mafperu.com",
+      "cc": "jpicoaga@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:51:11",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-30",
+          "plan": "PA-0299",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0299"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-10-30",
+          "plan": "PA-0323",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0323"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0324",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0324"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-31",
+          "plan": "PA-0325",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0325"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-15",
+          "plan": "PA-0326",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0326"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-01-30",
+          "plan": "PA-0327",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0327"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "PENDIENTE",
+          "fecha": "2027-01-30",
+          "plan": "PA-0328",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0328"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-15",
+          "plan": "PA-0329",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0329"
+        },
+        {
+          "correo": "cvargas@mafperu.com",
+          "responsable": "Vargas Alfaro Christian Jesús",
+          "correo_dueno": "jpicoaga@mafperu.com",
+          "dueno": "Picoaga Romero Jose Luis",
+          "estado": "VENCIDO",
+          "fecha": "2026-11-16",
+          "plan": "PA-0330",
+          "proceso": "N03.01. Evaluación Crediticia",
+          "unidad": "Créditos",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Riesgos Y Créditos",
+          "cod_plan": "PA-0330"
+        }
+      ],
+      "links_html": "<li><b>Créditos:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDTos2fzf1aS5hiKplU4LJ6Abgv9PwwjlJ6Cs9h5FHk1YU\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBXk-BWE97nRbon6qS5iY0bASQ98VvLi6DAXEdbgpz4Kpc\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    },
+    {
+      "responsable": "Madueño Juscamayta Diego Hernando",
+      "to": "dmadueno@mafperu.com",
+      "cc": "jlucero@mafperu.com",
+      "fecha_envio_inicial": "2026-12-18T08:51:14",
+      "periodo": "noviembre 2026",
+      "planes": [
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-30",
+          "plan": "PA-0332",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0332"
+        },
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-31",
+          "plan": "PA-0333",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0333"
+        },
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-30",
+          "plan": "PA-0334",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0334"
+        },
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2026-12-30",
+          "plan": "PA-0335",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0335"
+        },
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-31",
+          "plan": "PA-0337",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0337"
+        },
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-31",
+          "plan": "PA-0338",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0338"
+        },
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-31",
+          "plan": "PA-0339",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0339"
+        },
+        {
+          "correo": "dmadueno@mafperu.com",
+          "responsable": "Madueño Juscamayta Diego Hernando",
+          "correo_dueno": "jlucero@mafperu.com",
+          "dueno": "Lucero Quispe Judith Marivel",
+          "estado": "PENDIENTE",
+          "fecha": "2027-03-31",
+          "plan": "PA-0340",
+          "proceso": "N03.08. Gestión de Activación",
+          "unidad": "Operaciones",
+          "macroproceso": "N03. Otorgamiento Crediticio",
+          "area": "Contabilidad",
+          "cod_plan": "PA-0340"
+        }
+      ],
+      "links_html": "<li><b>Operaciones:</b> <a href=\"https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBGAzVdgCKSS5irsxhPjv2yAQXD0btO_alZVe5S27oR8e4\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Excel de seguimiento</a> | <a href=\"https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBPErfEMrlcR4Bf3zonITELATTH3NAn8E85VTT9LaVSTfk\" style=\"color:#C8102E; font-weight:bold; text-decoration:none;\">Carpeta de sustentos</a></li>",
+      "recordatorio_3_enviado": false,
+      "recordatorio_5_enviado": false
+    }
+  ],
+  "links_generados": [
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos y Marketing",
+      "unidad": "Seguros",
+      "archivo": "Seguimiento Planes - Seguros - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQAVehnomw_wTpuwdVIuOWLmAbd8vnoSOpoH9O9DXuQ-Vok",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCtU-u4cpX6RYfw4skT5vGgAcvygBZ7q_tKVn16HhhIpOQ"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "archivo": "Seguimiento Planes - Créditos - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDTos2fzf1aS5hiKplU4LJ6Abgv9PwwjlJ6Cs9h5FHk1YU",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBXk-BWE97nRbon6qS5iY0bASQ98VvLi6DAXEdbgpz4Kpc"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "archivo": "Seguimiento Planes - Nómina Y Administración De Personal - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDjSf8MxnmlQ567bxuT2s8cARumEfpE-7UjTE_zS-i10HY",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC0Y-1LCQtQR704yMvOjBs_AdgKwyECxfffg9tzOBuM56g"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Ventas",
+      "unidad": "Red Toyota",
+      "archivo": "Seguimiento Planes - Red Toyota - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQAR3lYHHg2nRoyk_nLDxP09AePUU0ljS8Nog2X2HIHNmTc",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCuELGI3MeSTp8FSTFwgCOQAVuY9aLowSpTWukhtV4ZxOA"
+    },
+    {
+      "macroproceso": "N01. Desarrollo y Gestión de Productos",
+      "area": "Productos Y Marketing",
+      "unidad": "Productos",
+      "archivo": "Seguimiento Planes - Productos - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQC_NxMec6WERrfKUxAmEcQkATjHrOGZ8mWrIsXGnq0pC9Q",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCOQgO4r5hgSrvC7jY53x-hAc8fWESMCUTGwQrfGW26FnI"
+    },
+    {
+      "macroproceso": "S11. Prevención Anticorrupción",
+      "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+      "unidad": "Plaft",
+      "archivo": "Seguimiento Planes - Plaft - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQD0kh3JR5pfRbi9ytV9pKUXAZAtU1_ktPTk4znH6vz4ClQ",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgABi5101xguSbd9zkmoc4dtAZk45l4Ttm9lBtZlCzcVKEk"
+    },
+    {
+      "macroproceso": "S09. Gestión Legal",
+      "area": "Legal",
+      "unidad": "Legal",
+      "archivo": "Seguimiento Planes - Legal - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCZs4Prb48uQK5JwsQpBBo_AYoOVX1eDSzS5XR86mCYemg",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDkBjNY83tpQZp8LSzf7h-4AVPG8qFXt8kUQQaM6TN5sQg"
+    },
+    {
+      "macroproceso": "C02. Gestión Corporativa",
+      "area": "Gerencia General",
+      "unidad": "Alta Gerencia",
+      "archivo": "Seguimiento Planes - Alta Gerencia - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCRmipXTVkyQIRnLROHeE-0AXhmOI5E4KVC5vV5Y3G-0gY",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBA8Yc7ozy7SKaUISzXOeeSAZlrBCGqy1sxUMVRfiCOGoM"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Finanzas",
+      "unidad": "Finanzas",
+      "archivo": "Seguimiento Planes - Finanzas - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQA3dflkbtsXRKCAWZIgnw79AaGONrjD72MAY-ZCkp9kGIY",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDFag49sjbiSIZG9WNt44V_AU_WXBd67KrZFG3HQm1VLf8"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Crédito Mercado Y Liquidez",
+      "archivo": "Seguimiento Planes - Riesgo De Crédito Mercado Y Liquidez - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBZMl9EQvxaSIWe8R_tY2ayATYCqdkvQt9VeDFeTWjl4XY",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDNCTT6-kioSZVL5rv7x2XWAa6mch0nHz5s8aIh34RL3cM"
+    },
+    {
+      "macroproceso": "S06. Gestión de Administración",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Administración Y Compras",
+      "archivo": "Seguimiento Planes - Administración Y Compras - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQAmByZb6TvdQLih2CvbxGhqARWT80LSsxwhGtgkwhLCLUk",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCaMRp2FpPLTK_3b9nr5lnOAcq0WBfAO_de5N3G6nOtGT0"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos Y Marketing",
+      "unidad": "Seguros",
+      "archivo": "Seguimiento Planes - Seguros - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDy2D3kwAvNQ4DNSHX0OB4jAdizUETCCqDdLJXyk_mf3BY",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCtU-u4cpX6RYfw4skT5vGgAcvygBZ7q_tKVn16HhhIpOQ"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "archivo": "Seguimiento Planes - Planeamiento Financiero Y Pricing - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCKzX7GP3VtSY1Y5kkumtDHAbJNa_9y_bTl8nhlk5ee3jE",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC6C9p-SlOwT67Jr1GY7XDxAfFK6k7pldaR8uWqxlHVX8Y"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "archivo": "Seguimiento Planes - Contable - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDEqmTzkHhlTLvMu0cMcM5CASvt2eJljjLeSS8MDGOpEf8",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBx7-QnVNSXTLJ60XZd582VAaaPElinmcBUGZOL286-wXk"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "archivo": "Seguimiento Planes - Riesgo De Modelo - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQC4Bzrm1DOOTqSFE3YwnWzVAWbeHaC_biY4lEx9LvmpOEI",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAaGo7k-EMOSpM0QNoPSQPaAQIE_0z3I-5oIWDgTvsHr80"
+    },
+    {
+      "macroproceso": "N05. Gestión del Servicio al Cliente",
+      "area": "Contabilidad",
+      "unidad": "Contabilidad",
+      "archivo": "Seguimiento Planes - Contabilidad - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCvGCOV5KTeQpPFOprh2vW6AYr_Dcniu3qRgEZW84YXYf8",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCfeUhaAiwER4Y7N1Mr2iZ5ARdGjuCmwlWjzTlWyXV4xj8"
+    },
+    {
+      "macroproceso": "N05. Gestión del Servicio al Cliente",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "archivo": "Seguimiento Planes - Desarrollo Y Proyectos Digitales - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCzW80UrJJLSKMETAKiKk_6AVrvDL72fBV2H15krpl0B-E",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA_AA3iadHORLfCwzgZ3RTbAebhqiy11pGHOxVJCcZv4gc"
+    },
+    {
+      "macroproceso": "N05. Gestión del Servicio al Cliente",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "archivo": "Seguimiento Planes - Diseño De Procesos - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDjPqE-jLXuTZs-RFdB4ILYATA4GWcN8YVdH39ypFeKfjo",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAeE4ov0yy8QIlpzRgVmbefAQYrYQ2S9LTskAVHHnIgBTc"
+    },
+    {
+      "macroproceso": "C01. Planificación Estratégica",
+      "area": "Planificación Estratégica",
+      "unidad": "Planificación Estratégica",
+      "archivo": "Seguimiento Planes - Planificación Estratégica - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBI6yEJgelERaGZNP-FaxdYATuvEh3Mpby0judj0i0yMG8",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCbDFz9OhtcS7W2w1-vZZDfAcaurSRcVTHzsKjbzgeDRfE"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "archivo": "Seguimiento Planes - Créditos - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBbCFY4nPuTSa85YfOJIE4vAabQbh2jipCY3r7Rw7s9TWQ",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBWTmg5x3XGSqC6dsDeM5iyAUDRtc9ROY0VJKG-ZrhOgcw"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "archivo": "Seguimiento Planes - Operaciones - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBGAzVdgCKSS5irsxhPjv2yAQXD0btO_alZVe5S27oR8e4",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBPErfEMrlcR4Bf3zonITELATTH3NAn8E85VTT9LaVSTfk"
+    },
+    {
+      "macroproceso": "N04. Soluciones de Pago",
+      "area": "Soluciones De Pago",
+      "unidad": "Gestión De Soluciones De Pago",
+      "archivo": "Seguimiento Planes - Gestión De Soluciones De Pago - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDDPnYqiRbmRZuuy9FP5Ly6Af5Si_QST1Z2XK524YmIe_s",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAUhexgoxfHTL47VWtTyOIwAZOkx4HBCsB4WCEMo1sMECc"
+    },
+    {
+      "macroproceso": "Gestión de Canales de Atención",
+      "area": "Experiencia Del Cliente",
+      "unidad": "Retención Y Omnicanalidad",
+      "archivo": "Seguimiento Planes - Retención Y Omnicanalidad - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQChNrqEKoxARplgjOYJEZ_-ASFda91h7zXC8edWM_3Ammo",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAwgGKYLOPBTLeQ1iNw5S9pAUeQlSSBgjoGj_aO8U9khZs"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Tesorería Y Control Financiero",
+      "archivo": "Seguimiento Planes - Tesorería Y Control Financiero - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBzNIhyfkwXQ6-ceXlEsuNtAXUgTfwETijq3ocDyaykcNI",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBQCx4t0SsHQLxu7h2Y5tMvAe55Kj1DVOzNxL0qb6UnZ1Y"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "archivo": "Seguimiento Planes - Desarrollo Y Proyectos Digitales - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQCFMHi2enMKRYrlnZn_zT_4ATt__Bh5-0lE084FfqXVrAI",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCrI3BpolIpT44-q4y65AJGATQn4VtElLM2ggYscoOxWec"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "archivo": "Seguimiento Planes - It Operaciones Y Seguridad - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQD_3uHFoi1GRKjdTReLD5jWAT6mTZHdtbJPD46pfWTq6Gw",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCO53DViDsgTpGxoApa6dcnAeqMEGSDL86TolcjDj4eYM0"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "archivo": "Seguimiento Planes - It Operaciones Y Seguridad - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQD9vLZT2ImBR4OWUHbSnc3rAY5A8ZhHQMiy3_aSfGhgM4o",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDqjRC4Rl_nSbJc54ZJ9eurAU1_n2ddlAFu9U_FCo9E-PQ"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "archivo": "Seguimiento Planes - Diseño De Procesos - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQDLLhBOyzXKS5I6TfJcBmH5AWUZBKOCieDO3Dt3oVpH3X4",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDJ13FL4jqXRLaQUxBHWjGJAWNtIiB1r7zM2mvAGGsF0yA"
+    },
+    {
+      "macroproceso": "S13. Gestión LAFT",
+      "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+      "unidad": "Plaft",
+      "archivo": "Seguimiento Planes - Plaft - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBrA0blIMScTKbgBq53cY00Adp-UHX2p0AsJ0eAu-v9NHk",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAdbAqksZPkSI8-kzgR7VDIAfIqqXYRgZwmWGnFZJpoiQ0"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "archivo": "Seguimiento Planes - It Operaciones Y Seguridad - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQA4YvZE7rWpTZ-fLaS8kfNFASvX477E5vBs5n1uUiqFbfg",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAcu-vF9E9_Rrp2k34I5ZoMAVmo0cFyJ9CrQOkypNnjrb8"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "archivo": "Seguimiento Planes - Riesgo De Modelo - noviembre 2026.xlsx",
+      "url_excel": "https://mafperu.sharepoint.com/:x:/s/RiesgosNoFinancieros/IQBm4q316T_9RovbhVOmCurVAba11NKGjIxFnztQsddE4CY",
+      "url_sustentos": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC4iHx6tXcwTq4dePzxVfqMAX24ZZfAlGGiXN1kHq0rATU"
+    }
+  ],
+  "links_sustentos_pa": [
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0025",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos y Marketing/Seguros/Sustentos PA/PA-0025",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD2kTlJOlaDRZvjlyhI_zXyAZmUuAoeEM5w3D0wKvcaYN4"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0037",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos y Marketing/Seguros/Sustentos PA/PA-0037",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDWFxeq2DA6T4vhvuC2V5QtAapovJFa7ZZnwLAlIfsS0i0"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0133",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos y Marketing/Seguros/Sustentos PA/PA-0133",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBFFmLjV44xTLYeZG3tU4WrAVeIcyr5FEQvBl5q_qFa-fI"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0134",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos y Marketing/Seguros/Sustentos PA/PA-0134",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDGf3PwT2v5TYLCapL4g-tcAfzIrbm4EeI1jhkoIiXZxGA"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0135",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos y Marketing/Seguros/Sustentos PA/PA-0135",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAlFXvIl2XXSZC_7ONQHqU3AY_ktjQvwcaiPh9TtRWutkg"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0136",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos y Marketing/Seguros/Sustentos PA/PA-0136",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCif2TMaf0XRb_-IyQlctHuAS12P5wEKJtdHuPyYpz57wI"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0080",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S08. Gestión de Riesgos/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0080",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDBSwkUpdNPRr1hgUraeXqJAYT1kbsKPcPErv7XbXfqXyA"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0086",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0086",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDp0GH7esVhTLxDMvzFSEHBAVka6zBWV25G8v8Gy9N9t4k"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0087",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0087",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDdowc8We1dQoW_d61plkIIAZeaZuxsgdmajwQd-Q9FTh8"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0156",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0156",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCvEc5e9sZBQ5zgoDxc2xKhAYBt0lXIK99hC-NA4jElQwg"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0157",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0157",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBhSY826on0RbZkz59tUJK-AWqXA1PmIQqdAxcwXl-oZvw"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0165",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0165",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDeMTPGNVGtRau-lF1lKei4AUMa4MD8Lk66D_pfg9kwgLQ"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0166",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0166",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCbowkQaWfqS6pcpnZvy-vpAeCk4H0hpSCQ3gWecfsrQfQ"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0167",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0167",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD925YGy6-6S73JnOamBoF4AVDkpOcdXKEGv0-f_WE3yOE"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0168",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0168",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgABKS7hvDISRpZEBQYcdJAuATDFgMW2NNI1Zk2VTVPLjfg"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0169",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0169",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCbbSralEaGQLKqNtdZwIFoAT_I9PaiUL7PUIYCieTrSPE"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0170",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0170",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBSrd7XmO29SoFazdhHG-asAa9K7MZF39b2g72vqWswQNw"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0171",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0171",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD_ZNm72YuDSLGguUKn8TjFASA6mKftdKiF_ZV_KU921h0"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0172",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0172",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAO9OJVFpn-SrqnLDTDLrSAAUziv_AYM072mSYuPi3WneM"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0173",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0173",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA3W5Qv08LzR4-Dpt8Eg-DbAfFgB6j_HnYYtXy7FjhJFPs"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0174",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0174",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCr5yps36vkSbsW2i3JRIS_AUu1VESPuyrv64wmc-kZ3Aw"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0175",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0175",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgB7eyoDpIN2S5OzhsynV87WAQfOnbQn8LyI37BLOzBN73A"
+    },
+    {
+      "macroproceso": "S05. Gestión del Capital Humano",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Nómina Y Administración De Personal",
+      "cod_plan": "PA-0176",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S05. Gestión del Capital Humano/Gestiones Humanas Y Administración/Nómina Y Administración De Personal/Sustentos PA/PA-0176",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBby9Wvs2SOQL3Z7FGCgPMmAeaf4JR6-Ssr6uXrt40eN3w"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Ventas",
+      "unidad": "Red Toyota",
+      "cod_plan": "PA-0088",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Ventas/Red Toyota/Sustentos PA/PA-0088",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA_BBEkBuXyR7D3sOG_r99VAfoI5F4ChSY_JBHZGedA1rg"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Ventas",
+      "unidad": "Red Toyota",
+      "cod_plan": "PA-0089",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Ventas/Red Toyota/Sustentos PA/PA-0089",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD169zM14YZTZZSRFkI_W6KARsEDCxo2u531bgTIGhsk5Y"
+    },
+    {
+      "macroproceso": "N01. Desarrollo y Gestión de Productos",
+      "area": "Productos Y Marketing",
+      "unidad": "Productos",
+      "cod_plan": "PA-0090",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N01. Desarrollo y Gestión de Productos/Productos Y Marketing/Productos/Sustentos PA/PA-0090",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCccK0PF0atSJuXHIXcDDYxATYXbXtLJtGKw9F5I9uNJtI"
+    },
+    {
+      "macroproceso": "S11. Prevención Anticorrupción",
+      "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+      "unidad": "Plaft",
+      "cod_plan": "PA-0096",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S11. Prevención Anticorrupción/Prevención De Lavado De Activos Y Financiamiento Del Terrorismo/Plaft/Sustentos PA/PA-0096",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAjk1yT9ehkT7jcyj6UF6JEAYB9aQGkz6pS-w3FbilFxYY"
+    },
+    {
+      "macroproceso": "S11. Prevención Anticorrupción",
+      "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+      "unidad": "Plaft",
+      "cod_plan": "PA-0097",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S11. Prevención Anticorrupción/Prevención De Lavado De Activos Y Financiamiento Del Terrorismo/Plaft/Sustentos PA/PA-0097",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBYb_mgnrWJSLFm-lyfYrXkARiFY6a_aZlCW73QYRiaaP0"
+    },
+    {
+      "macroproceso": "S11. Prevención Anticorrupción",
+      "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+      "unidad": "Plaft",
+      "cod_plan": "PA-0098",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S11. Prevención Anticorrupción/Prevención De Lavado De Activos Y Financiamiento Del Terrorismo/Plaft/Sustentos PA/PA-0098",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC6Xmoiol9lSagM6MXAvgvKAfVuXU12TCYx8mAT1_F626k"
+    },
+    {
+      "macroproceso": "S09. Gestión Legal",
+      "area": "Legal",
+      "unidad": "Legal",
+      "cod_plan": "PA-0102",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S09. Gestión Legal/Legal/Legal/Sustentos PA/PA-0102",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAQCh1O0TwSRbTp3FRySpJQAcy06061nb4Q88KceITaBHg"
+    },
+    {
+      "macroproceso": "S09. Gestión Legal",
+      "area": "Legal",
+      "unidad": "Legal",
+      "cod_plan": "PA-0103",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S09. Gestión Legal/Legal/Legal/Sustentos PA/PA-0103",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBf_FfLaqCDS5N9mk3fjyNbAaAzwn3GjInwh7eGi3vn96Y"
+    },
+    {
+      "macroproceso": "C02. Gestión Corporativa",
+      "area": "Gerencia General",
+      "unidad": "Alta Gerencia",
+      "cod_plan": "PA-0112",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/C02. Gestión Corporativa/Gerencia General/Alta Gerencia/Sustentos PA/PA-0112",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCMF2JM37tVToibJIxaqDnEAYiXb2LKQKUo-iCpQBSDCj0"
+    },
+    {
+      "macroproceso": "C02. Gestión Corporativa",
+      "area": "Gerencia General",
+      "unidad": "Alta Gerencia",
+      "cod_plan": "PA-0113",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/C02. Gestión Corporativa/Gerencia General/Alta Gerencia/Sustentos PA/PA-0113",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBnwz4I3JsgSK_F-cT5VUKCAa27qSTGnaZF85yaYeTsKFk"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Finanzas",
+      "unidad": "Finanzas",
+      "cod_plan": "PA-0121",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S08. Gestión de Riesgos/Finanzas/Finanzas/Sustentos PA/PA-0121",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBYBNulwOPpQaEpqwd9B7_SAeohV2NNZPnj57PWKm4-wCQ"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Finanzas",
+      "unidad": "Finanzas",
+      "cod_plan": "PA-0122",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S08. Gestión de Riesgos/Finanzas/Finanzas/Sustentos PA/PA-0122",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCU2LpxtJARSLLAuxOgy5WcASYiasBS4T3TAG2gdFm9178"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Crédito Mercado Y Liquidez",
+      "cod_plan": "PA-0123",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S08. Gestión de Riesgos/Riesgos Y Créditos/Riesgo De Crédito Mercado Y Liquidez/Sustentos PA/PA-0123",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC80sNCItfUQbVqEB0dTyIVAXJxYpMwjBZQESiFMN3S2zk"
+    },
+    {
+      "macroproceso": "S06. Gestión de Administración",
+      "area": "Gestiones Humanas Y Administración",
+      "unidad": "Administración Y Compras",
+      "cod_plan": "PA-0124",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S06. Gestión de Administración/Gestiones Humanas Y Administración/Administración Y Compras/Sustentos PA/PA-0124",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCOM8moz5p8QZGnlwKPJGaXAeAsi-KEEFXZD_1ejV9N-Nk"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos Y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0025",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos Y Marketing/Seguros/Sustentos PA/PA-0025",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD2kTlJOlaDRZvjlyhI_zXyAZmUuAoeEM5w3D0wKvcaYN4"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos Y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0037",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos Y Marketing/Seguros/Sustentos PA/PA-0037",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDWFxeq2DA6T4vhvuC2V5QtAapovJFa7ZZnwLAlIfsS0i0"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos Y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0133",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos Y Marketing/Seguros/Sustentos PA/PA-0133",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBFFmLjV44xTLYeZG3tU4WrAVeIcyr5FEQvBl5q_qFa-fI"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos Y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0134",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos Y Marketing/Seguros/Sustentos PA/PA-0134",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDGf3PwT2v5TYLCapL4g-tcAfzIrbm4EeI1jhkoIiXZxGA"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos Y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0135",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos Y Marketing/Seguros/Sustentos PA/PA-0135",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAlFXvIl2XXSZC_7ONQHqU3AY_ktjQvwcaiPh9TtRWutkg"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Productos Y Marketing",
+      "unidad": "Seguros",
+      "cod_plan": "PA-0136",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Productos Y Marketing/Seguros/Sustentos PA/PA-0136",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCif2TMaf0XRb_-IyQlctHuAS12P5wEKJtdHuPyYpz57wI"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0138",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0138",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBgVCIrpiIoRo5jE-mzKgEZAXKWW7gW3Ns0-9OcdDwi5vo"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0139",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0139",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCakKn71vhzQ5MAO6HLQsmOAZ3itvUlsNw7qp21cA--zEk"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0140",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0140",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDUaSYuPDgASLfib_Pv3XJsAWIkOMIxJgWbb3L6Sk5lfUE"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0141",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0141",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAQQadDh7juSqbMe9b4H20DATvm1JY74xuPmIG7A3DQhHg"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0142",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0142",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAm3f7bV9TeTqrPCJepeRA3AV-_nCSbmNztuGdsB-5DGA0"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0143",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0143",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC813cIBd6ETLfJx8kRqn2KASnAwk6-QhASIUM4eYoO55U"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0144",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0144",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBQS0VqKk5PQrCiFLH8BW7YAQ85Cb_WuCU48wxtkM06uZI"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0145",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0145",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC4eksEHpO4S7ciwpf0m0whAb0HTpn55eprbIGhvJplM_Q"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0146",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0146",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDHnK5TX1lpSaEZKVJ7hrLFAUFJl5biE3xgSrK4H7dSmoI"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Planeamiento Financiero Y Pricing",
+      "cod_plan": "PA-0147",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Planeamiento Financiero Y Pricing/Sustentos PA/PA-0147",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBHeuA4du8xTrAZ6Tt3ePDRASCiG3sU_34ZEX5pOl8akyc"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0149",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0149",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBkeWHfW1lGTLs0bvEBHLbdATHWVMA8kNhSC1-E_alPeu8"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0150",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0150",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBpdh-0GDBeSZRYwm-AavGGAWLwNC8YRe-wstutkJl-BaI"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0151",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0151",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCiLP5nib5rSoGBG0YMynXXAUWcG4OEtQtSMqKBXUuw3hw"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0152",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0152",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAaEjSjqotkTIOMJcYuLIFlAcwXAGYpTylPcuIUeV36j7w"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0178",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0178",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBCey6ATmjuQLXarZjfkUcXAUoDK_tzYGM5539zolwbkZo"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0179",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0179",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBcURUsTlLaRazqt7sRl_7MAStc0JpFws-m6dvXZQ6ZKIo"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0180",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0180",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBpu7hsl-OwSastoCIUdgLCAUW3e1C_myPrxopiif8Rli4"
+    },
+    {
+      "macroproceso": "S02. Gestión Contable",
+      "area": "Contabilidad",
+      "unidad": "Contable",
+      "cod_plan": "PA-0181",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S02. Gestión Contable/Contabilidad/Contable/Sustentos PA/PA-0181",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCnbtBw1rNSQqDf2JzXS5plAV5BQbWxfPZq7gzpBTM73qw"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "cod_plan": "PA-0153",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S08. Gestión de Riesgos/Riesgos Y Créditos/Riesgo De Modelo/Sustentos PA/PA-0153",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBEqv6qPQ-cSJPAWghqJpGaAd8UsoSHwVFJ1vASmghUAf4"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "cod_plan": "PA-0154",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S08. Gestión de Riesgos/Riesgos Y Créditos/Riesgo De Modelo/Sustentos PA/PA-0154",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD2AS2WE-HhQZE-NtG3PkSZAbx0o4O_R36BuxrqWUNA62Y"
+    },
+    {
+      "macroproceso": "S08. Gestión de Riesgos",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "cod_plan": "PA-0155",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S08. Gestión de Riesgos/Riesgos Y Créditos/Riesgo De Modelo/Sustentos PA/PA-0155",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAuEk8SWEOSRpTjbQP5RXNgAcDU6u5LI7KvuAzE9KIFOaE"
+    },
+    {
+      "macroproceso": "N05. Gestión del Servicio al Cliente",
+      "area": "Contabilidad",
+      "unidad": "Contabilidad",
+      "cod_plan": "PA-0161",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N05. Gestión del Servicio al Cliente/Contabilidad/Contabilidad/Sustentos PA/PA-0161",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDC6Sojq8lpRK7Kq6oXgEYoAW3nfw16vXcydL4_96Vmxa8"
+    },
+    {
+      "macroproceso": "N05. Gestión del Servicio al Cliente",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "cod_plan": "PA-0163",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N05. Gestión del Servicio al Cliente/Tecnología Y Data/Desarrollo Y Proyectos Digitales/Sustentos PA/PA-0163",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCjTba1RNYSRLOxA7qzjbt-AfLloP2FfHBnL73Kklr-iNs"
+    },
+    {
+      "macroproceso": "N05. Gestión del Servicio al Cliente",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "cod_plan": "PA-0164",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N05. Gestión del Servicio al Cliente/Tecnología Y Data/Diseño De Procesos/Sustentos PA/PA-0164",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAfS9jehZ1BQpqn9dWNIG75AZGJgJDR7EpDKakrYM1cHCE"
+    },
+    {
+      "macroproceso": "C01. Planificación Estratégica",
+      "area": "Planificación Estratégica",
+      "unidad": "Planificación Estratégica",
+      "cod_plan": "PA-0177",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/C01. Planificación Estratégica/Planificación Estratégica/Planificación Estratégica/Sustentos PA/PA-0177",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBj-zIRmLnaRpkGCmbdPdapAb-l8H-GWGx4U_acOnR5UNY"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0183",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0183",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBHxWLpymbKTqlJAesM3UpyAZ0IGwxo6bvXcWDvGgOfsvM"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0184",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0184",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBateB5apndRYJ5d3bLXwOTAZCcdoJI7t3gFaoFAP9pDcs"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0295",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0295",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDYmda6jW77TqWzj-e5OqJ8AZ0Q0zQwh8PY-dHsUFEkkJ8"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0296",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0296",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgB2_VIhjVi9SJRdbTFHt-9nAcdGZH0Qu-ZnT8cco4Ptr-0"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0297",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0297",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgArhTUiDM0jTaDsR9pZwkMPAdtjzhtU3nJ6mzGBgr65src"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0298",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0298",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCVaHH4Yv7iQYrkVD2tVxQ8AUwID9lM-oQwZbXlskiTSJs"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0299",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0299",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCYmdhzf9PgSL9fD-qySbsLASI0uLtRkBKqw8-0cIw-Y1o"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0323",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0323",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBmvw1qO53JTrABO2dUXNjNAYwRV9xIac67G2h6cJLFQAA"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0324",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0324",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCQLQfjMuTzRYwbEm2lfSl-AeMM8fxcdsgrqQ9aEQ3kfsw"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0325",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0325",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgB-bS9U8HcLQ6w7H35iN1yzAXvktuNjnd57jfoDTil1PDQ"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0326",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0326",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAj-CliCYYzS7v7OAFnUSouAchSqZxhjcvPTUDb-JCLNx8"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0327",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0327",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDJT2HDB3hyTIzHnjsiqws-Ads2qw55q1BJ6tNn-EaE7MA"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0328",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0328",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBKfN7g0DEERK6PUyQ7GpzCASenQ9vklkp2SOwnCj5ACoo"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0329",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0329",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDMoX4DpNCrR6pq3rgv4dxpAayI5JT3kzatVRRm6V6eGDw"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Créditos",
+      "cod_plan": "PA-0330",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Créditos/Sustentos PA/PA-0330",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCpbn50fP_wQKCvny40-Ba7AVhu0D-xCpAPGZRJJtDmvJM"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0185",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0185",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDZQJJrLqfQT40poQNRnH2MASb43_74pQJtKrhLwp5IkKg"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0332",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0332",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDw00kvLEvURKlRhffZ1LToAbrgry1fW355APFD44mESjE"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0333",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0333",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA7p8Msbas2S6yX8U9BLs6wAWJyBNvWvUfemNCiAZNEhrA"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0334",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0334",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCrKosWdJ4mRZzLKJpRt_PxAegsaHnq1_42IA0NKBH4fFI"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0335",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0335",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBIuGLZkO0MS45uWe4bzyvBAaL1ZfujY8P8zRQZSTVkm0k"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0337",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0337",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAWzPvUyx-UQKa_Z2t6fviLAeo7xFQ3LbZ2GelSWTOHswo"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0338",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0338",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC-oAmPgI-MSo-TDhRKQFd5AQSMg9LLxsaE8YJ4jsXKklo"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0339",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0339",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgC7VvM8TKhqTa07ywGYcNbwAY3f5V5exQvwMOdq-dUw58M"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Contabilidad",
+      "unidad": "Operaciones",
+      "cod_plan": "PA-0340",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Contabilidad/Operaciones/Sustentos PA/PA-0340",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAcJuvkl0r8Q5KUANtpy_N3AXV4VG2VtmCWkwKMDxRSHhU"
+    },
+    {
+      "macroproceso": "N04. Soluciones de Pago",
+      "area": "Soluciones De Pago",
+      "unidad": "Gestión De Soluciones De Pago",
+      "cod_plan": "PA-0189",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N04. Soluciones de Pago/Soluciones De Pago/Gestión De Soluciones De Pago/Sustentos PA/PA-0189",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBHEI6lVDhDTaX0NkK5qkOrAUyUHxHOrS4PuLPw5I1QazA"
+    },
+    {
+      "macroproceso": "N04. Soluciones de Pago",
+      "area": "Soluciones De Pago",
+      "unidad": "Gestión De Soluciones De Pago",
+      "cod_plan": "PA-0190",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N04. Soluciones de Pago/Soluciones De Pago/Gestión De Soluciones De Pago/Sustentos PA/PA-0190",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCb6sYm-S6ARKWZ8qL5-GkgAXBFJ84sUkqozx1-GEAgYtY"
+    },
+    {
+      "macroproceso": "Gestión de Canales de Atención",
+      "area": "Experiencia Del Cliente",
+      "unidad": "Retención Y Omnicanalidad",
+      "cod_plan": "PA-0191",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/Gestión de Canales de Atención/Experiencia Del Cliente/Retención Y Omnicanalidad/Sustentos PA/PA-0191",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD8B9fo_FNgRaUe4vF4LS1lAU0QgUcK3iwogP0m-dIhk7Y"
+    },
+    {
+      "macroproceso": "S01. Gestión Financiera",
+      "area": "Finanzas",
+      "unidad": "Tesorería Y Control Financiero",
+      "cod_plan": "PA-0196",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S01. Gestión Financiera/Finanzas/Tesorería Y Control Financiero/Sustentos PA/PA-0196",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDrbjrVw1_eQ4OF4yMHPKWuATwyIw2XBcuLD-B-J-ybu-I"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "cod_plan": "PA-0222",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/Desarrollo Y Proyectos Digitales/Sustentos PA/PA-0222",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBZ_SJIS9e0TLcEQHRi8vMpAWUXsSwu2sf0rYUo6p8ubuE"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "cod_plan": "PA-0223",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/Desarrollo Y Proyectos Digitales/Sustentos PA/PA-0223",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDonQi9plalQZgB04C9dRymAXIeYZx7xCg66UIHT9ulJ3I"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "cod_plan": "PA-0228",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/Desarrollo Y Proyectos Digitales/Sustentos PA/PA-0228",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD1A4D0iaeeR6c3O4Q6M-q7ARO3bnj89JrGuPEL8Hx4VWY"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "cod_plan": "PA-0232",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/Desarrollo Y Proyectos Digitales/Sustentos PA/PA-0232",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAoI4vYhmMOS6t2j2GHP6-YAaU87x_9y1M8LPE0_cr20ME"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "cod_plan": "PA-0247",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/Desarrollo Y Proyectos Digitales/Sustentos PA/PA-0247",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA_9jms9YbEQKvV8KvwcwzaAUK3DF2eTHGmNSnqrNaybKw"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "Desarrollo Y Proyectos Digitales",
+      "cod_plan": "PA-0252",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/Desarrollo Y Proyectos Digitales/Sustentos PA/PA-0252",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBJfglfVJAXT6xmtk9Es41mAdjABKRfKxayWtyBbR6qJSQ"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0229",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0229",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgB3z7T4OFreQ5kaIPNhGZVMAfFqYriCta9LqNQ85__-rdA"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0233",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0233",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAAugRZwaX_Q7KT7vRx7BJnARYvs2shP3j4q1d8ah4p4hs"
+    },
+    {
+      "macroproceso": "N02. Comercialización y Venta",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0236",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N02. Comercialización y Venta/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0236",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBLytV0cvjVQLNIEqmy-Ln-AXzLMd3i0ZL5fVbJn4oOVMs"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0269",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0269",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBFxsUCe8roQr6qcqumeQ7oAarOwdNhP6-py-qsRGUAtTI"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0305",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0305",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBZsk4mxyjiS7I9U3wcdL0iAW6DznFEIYQGSo1eZN_C3VA"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0306",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0306",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAffNqtOi7jSJbZGhsaECYYAdyMtARc2DPwxQlvgL_YVRw"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0307",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0307",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCHqjjfV4vQTo8fzYBDoCCZAemQMWrVy58HMq9Bxme1fGs"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0308",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0308",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgA7mEvwAWWRS7J1D8Q3uQBdAUuTKrClDc4M3k3TN6ebejw"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0309",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0309",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgD_kdAWRzhsQJWLmrGELVXSAbW3MEeUHjFvbtLu0fRAVEU"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0310",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0310",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCPVFvLSXNTRJY-UUTE9WmqARC7jfarkCMGR2LnIg55gcQ"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "cod_plan": "PA-0271",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/Diseño De Procesos/Sustentos PA/PA-0271",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgB6Cqoue_naTJOFIA1KLd26AVfjZ-DqgybcJw9-Qq-iu-E"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "cod_plan": "PA-0272",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/Diseño De Procesos/Sustentos PA/PA-0272",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAe_3PwRwgGSYGhomE-oWVAAT9be91CEwn1CHUETNeQalg"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "cod_plan": "PA-0274",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/Diseño De Procesos/Sustentos PA/PA-0274",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDcLqsEXPflS6ftjnsyK3jHAf2j5wmq0DpNHc4RSju3bLs"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "cod_plan": "PA-0275",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/Diseño De Procesos/Sustentos PA/PA-0275",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBzW2f5xEnHRL273J-RQ7PMAUgevh6JJir3K_h34h8dWEo"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "cod_plan": "PA-0276",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/Diseño De Procesos/Sustentos PA/PA-0276",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBg__Mhit8rQYRp7dAx0lHCAfwndW2AMn8_hykny84r-7E"
+    },
+    {
+      "macroproceso": "S03. Gestión de TI",
+      "area": "Tecnología Y Data",
+      "unidad": "Diseño De Procesos",
+      "cod_plan": "PA-0293",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S03. Gestión de TI/Tecnología Y Data/Diseño De Procesos/Sustentos PA/PA-0293",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDLMcodYmHwTo7r936dKfL6AWFfmgPm7m1O0TsHKmJWJTM"
+    },
+    {
+      "macroproceso": "S13. Gestión LAFT",
+      "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+      "unidad": "Plaft",
+      "cod_plan": "PA-0301",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S13. Gestión LAFT/Prevención De Lavado De Activos Y Financiamiento Del Terrorismo/Plaft/Sustentos PA/PA-0301",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCTuF3L7XkqRYUJ9dGj1T6OATn-X7sKNBoUffxnLIyV4NY"
+    },
+    {
+      "macroproceso": "S13. Gestión LAFT",
+      "area": "Prevención De Lavado De Activos Y Financiamiento Del Terrorismo",
+      "unidad": "Plaft",
+      "cod_plan": "PA-0303",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/S13. Gestión LAFT/Prevención De Lavado De Activos Y Financiamiento Del Terrorismo/Plaft/Sustentos PA/PA-0303",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgApCkULMK1nQoZ8TPzSEDs_AZDrKTtltfvO2fwF3b3Qozg"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0311",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0311",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgAmivbmLzejSLFxDUCZ9IwYATBB0urgAW-rBht5ID0CLtQ"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Tecnología Y Data",
+      "unidad": "It Operaciones Y Seguridad",
+      "cod_plan": "PA-0312",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Tecnología Y Data/It Operaciones Y Seguridad/Sustentos PA/PA-0312",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBx3Nly1SDyRa5SMcnClq-oAc7nUBROrITZIFrKfs1925U"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "cod_plan": "PA-0313",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Riesgo De Modelo/Sustentos PA/PA-0313",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCob8e3KaBFT4xo6gIplxYdAU2XEGBZFrJAI0AHh7-LOtE"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "cod_plan": "PA-0318",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Riesgo De Modelo/Sustentos PA/PA-0318",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgCdjQ1UyIv7QYX5VgupgB5ZAR9SnZGnXeVEXAmpJCuCXAo"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "cod_plan": "PA-0320",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Riesgo De Modelo/Sustentos PA/PA-0320",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgDoo6pLd4JsQbn1vGngVN2OAcujFMrnG8EN0YBEX8yLECQ"
+    },
+    {
+      "macroproceso": "N03. Otorgamiento Crediticio",
+      "area": "Riesgos Y Créditos",
+      "unidad": "Riesgo De Modelo",
+      "cod_plan": "PA-0321",
+      "ruta_sustento_pa": "/Documentos Compartidos/Riesgo Operacional/Seguimiento de planes de acción/N03. Otorgamiento Crediticio/Riesgos Y Créditos/Riesgo De Modelo/Sustentos PA/PA-0321",
+      "url_sustento_pa": "https://mafperu.sharepoint.com/:f:/s/RiesgosNoFinancieros/IgBUXv7x1GocR6HsUtZCN9v3AcN1tFtqj0cNjn5zQVRWIhQ"
+    }
+  ]
+}
